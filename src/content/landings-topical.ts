@@ -727,6 +727,7 @@ export const TOPICAL_LANDINGS: Record<string, Landing> = {
     ],
     related: [
       { label: "Online marketing bureau Venlo", to: "/online-marketing-venlo/" },
+      { label: "SEO Venlo", to: "/seo-venlo/" },
       { label: "SEO Limburg", to: "/seo-limburg/" },
       { label: "Online marketing uitbesteden", to: "/online-marketing/uitbesteden/" },
       { label: "Wat online marketing kost", to: "/tarieven-seo/" },

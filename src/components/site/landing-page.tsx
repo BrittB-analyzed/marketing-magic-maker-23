@@ -5,13 +5,21 @@ import { CtaBand, FaqBlock, PageHero, Section, SectionHeading, faqJsonLd } from 
 import { BrandIcon, type BrandIconName } from "./brand-icon";
 import type { Landing } from "@/content/landings";
 import { seoMetaWithFallback } from "@/data/seo-meta";
+import { graph, localBusinessSchema, personSchema } from "@/lib/schema";
 
 const SECTION_ICONS: BrandIconName[] = ["seo", "geo", "keywords", "content", "linkbuilding", "grafiek"];
 
 export function landingHead(data: Landing, path?: string) {
   return {
     meta: seoMetaWithFallback(path ?? "", data.title, data.description),
-    scripts: [{ type: "application/ld+json", children: faqJsonLd(data.faq) }],
+    scripts: [
+      { type: "application/ld+json", children: faqJsonLd(data.faq) },
+      // Pagina's met een antwoordblok krijgen ook de vestiging en Britt als
+      // persoon mee, zodat AI-zoekmachines naam, plaats en rol aan elkaar koppelen.
+      ...(data.antwoord
+        ? [{ type: "application/ld+json", children: graph(localBusinessSchema(), personSchema()) }]
+        : []),
+    ],
   };
 }
 
@@ -19,7 +27,15 @@ export function LandingPage({ data, extra }: { data: Landing; extra?: React.Reac
   return (
     <SiteLayout>
       <PageHero eyebrow={data.eyebrow} title={data.h1} intro={data.intro} />
-      <Section>
+      {data.antwoord && (
+        <div className="mx-auto max-w-6xl px-6 pt-12 sm:pt-16">
+          <div className="rounded-2xl border border-brand-line border-l-4 border-l-brand-red bg-white p-7">
+            <h2 className="text-xl font-semibold tracking-tight">{data.antwoord.kop}</h2>
+            <p className="mt-3 text-base leading-relaxed text-brand-ink">{data.antwoord.tekst}</p>
+          </div>
+        </div>
+      )}
+      <Section className={data.antwoord ? "!pt-12 sm:!pt-16" : ""}>
         <div className="grid gap-12 lg:grid-cols-[1.3fr_0.7fr]">
           <div className="space-y-10">
             {data.sections.map((s, i) => (

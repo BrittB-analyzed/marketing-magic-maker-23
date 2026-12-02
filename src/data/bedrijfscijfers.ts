@@ -27,8 +27,14 @@ export const BEDRIJFSCIJFERS = {
   gemiddeldeGroei: "+500%",
   /** Reactietijd op aanvragen. */
   reactietijd: "binnen 24 uur",
-  /** Vestigingsplaats. */
-  plaats: "Venlo",
+  /** Vestigingsplaats. Arcen valt onder de gemeente Venlo. */
+  plaats: "Arcen (gemeente Venlo)",
+  /** Jaar waarin Britt Daemen als SEO- en GEO-specialist begon. */
+  ervaringSinds: 2016,
+  /** Aantal opdrachtgevers dat positief over ons werk oordeelde (reviews en referenties samen). */
+  positieveOpdrachtgevers: "meer dan 80",
+  /** Garantievoorwaarde, zoals ook op /online-marketing/ beschreven. */
+  garantie: "no cure – no pay-garantie: er wordt doorgewerkt tot je meetbaar resultaat boekt",
   /** Werkgebied. */
   werkgebied: "Nederland en België",
 } as const;

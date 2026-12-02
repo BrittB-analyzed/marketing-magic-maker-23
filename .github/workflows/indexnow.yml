@@ -1,0 +1,32 @@
+# Meldt na elke uitrol de gewijzigde pagina's aan bij Bing via IndexNow.
+# Hostinger bouwt na een push naar main een paar minuten; daarom eerst wachten.
+name: IndexNow na uitrol
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+    inputs:
+      alles:
+        description: "Alle URL's uit de sitemap aanmelden (anders alleen die van de laatste 2 dagen)"
+        type: boolean
+        default: false
+
+jobs:
+  indexnow:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Wachten tot de Hostinger-uitrol klaar is
+        if: github.event_name == 'push'
+        run: sleep 480
+      - name: Aanmelden bij IndexNow
+        run: |
+          if [ "${{ inputs.alles }}" = "true" ]; then
+            node scripts/indexnow.mjs
+          else
+            node scripts/indexnow.mjs --dagen 2
+          fi
