@@ -93,6 +93,21 @@ export function localBusinessSchema() {
   };
 }
 
+/** Britt Daemen als persoon, gekoppeld aan de organisatie. */
+export function personSchema() {
+  return {
+    "@type": "Person",
+    "@id": `${SITE_URL}/#britt-daemen`,
+    name: AUTEUR.naam,
+    jobTitle: AUTEUR.functie,
+    url: AUTEUR.url,
+    sameAs: [AUTEUR.linkedin],
+    knowsAbout: [...VAKGEBIEDEN],
+    worksFor: { "@id": ORG_ID },
+    workLocation: { "@id": `${SITE_URL}/#vestiging` },
+  };
+}
+
 export function serviceSchema({
   name,
   description,

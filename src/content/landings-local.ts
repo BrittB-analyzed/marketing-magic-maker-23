@@ -517,6 +517,7 @@ export const LOCAL_LANDINGS: Record<string, Landing> = {
     related: [
       { label: "SEO uitbesteden", to: "/online-marketing/seo-uitbesteden/" },
       { label: "SEO Limburg", to: "/seo-limburg/" },
+      { label: "SEO Venlo", to: "/seo-venlo/" },
       { label: "Tarieven SEO", to: "/tarieven-seo/" },
     ],
   },
@@ -575,6 +576,7 @@ export const LOCAL_LANDINGS: Record<string, Landing> = {
     related: [
       { label: "Online marketing bureau Venray", to: "/online-marketing-venray/" },
       { label: "SEO Blerick voor Venlo-West", to: "/seo-blerick/" },
+      { label: "SEO Venlo", to: "/seo-venlo/" },
       { label: "SEO Limburg", to: "/seo-limburg/" },
       { label: "SEO uitbesteden aan een vaste specialist", to: "/online-marketing/seo-uitbesteden/" },
     ],
@@ -640,7 +642,7 @@ export const LOCAL_LANDINGS: Record<string, Landing> = {
   "seo-belfeld": {
     eyebrow: "Local SEO",
     h1: "SEO Belfeld– meer online rendement met een online specialist !",
-    title: "SEO Belfeld: SEO-specialist regio Venlo | B. Analyzed",
+    title: "SEO Belfeld: SEO-specialist Belfeld en Beesel | B. Analyzed",
     description: "SEO specialist in Belfeld nodig? Meerdere top 3-posities in Google en Bing, meer bezoekers en leads. Audit vanaf € 599,-.",
     intro: "In 2024 is SEO, oftewel zoekmachineoptimalisatie, onmisbaar geworden. Voor veel MKB bedrijven, lokale restaurants en online bureaus is online marketing dé manier om de juiste doelgroep te bereiken en meer bezoekers naar hun website te trekken. Met een doordachte digitale marketingstrategie en effectieve zoekmachineoptimalisatie vergroot je je online zichtbaarheid, behaal je hogere posities in Google en zorg je voor een continue stroom van websitebezoekers. Benieuwd hoe jullie website momenteel scoort in Google? Vraag nu een gratis SEO-scan aan en scoor in de regio, landelijk of internationaal! opdrachtgevers beoordelen ons met een 9.8 op Google Mijn Bedrijf Super transparante en persoonlijke werkwijze +60 tevreden klanten kozen voor o.a. SEO Limburg en SEO Venlo Meer dan 100 nummer 1 posities in Google Gegarandeerd een geweldig ROI Meer dan 12 jaar ervaring",
     bullets: [
@@ -1130,6 +1132,7 @@ export const LOCAL_LANDINGS: Record<string, Landing> = {
     ],
     related: [
       { label: "SEO Limburg", to: "/seo-limburg/" },
+      { label: "SEO Venlo", to: "/seo-venlo/" },
       { label: "GEO-specialist Venlo", to: "/geo-specialist-venlo/" },
       { label: "GEO-optimalisatie: zo werkt het", to: "/online-marketing/geo-optimalisatie/" },
       { label: "Case: Meubel & Outlet Weert nummer 1", to: "/cases/6600x-meubel-outlet-nummer-1-in-google/" },
