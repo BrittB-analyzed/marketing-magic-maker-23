@@ -20,7 +20,7 @@ export const LOCAL_LANDINGS: Record<string, Landing> = {
       },
       {
         h: "Waarom een SEO-specialist uit Venlo?",
-        p: "Omdat we de markt kennen. Venlo is een logistieke en agrarische regio met de Greenport, bedrijventerreinen als Trade Port en Venlo-Oost en veel Duitse klanten over de grens. Dat vraagt om andere zoekwoorden dan in de Randstad, en soms om een Duitstalige pagina. We zitten in de regio, je kunt langskomen of wij komen naar jou, en je werkt altijd met dezelfde specialist in plaats van met een accountmanager die je doorverwijst.",
+        p: "Omdat we de markt kennen. Venlo is een logistieke en agrarische regio met de Greenport en veel Duitse klanten over de grens. Dat vraagt om andere zoekwoorden dan in de Randstad, en soms om een Duitstalige pagina. We zitten in de regio en je werkt altijd met dezelfde specialist in plaats van met een accountmanager die je doorverwijst.",
       },
       {
         h: "Zo pakken we SEO in Venlo aan",
@@ -40,7 +40,7 @@ export const LOCAL_LANDINGS: Record<string, Landing> = {
       },
       {
         h: "Linkbuilding",
-        p: "Backlinks blijven een belangrijke rankingfactor. We verdienen links van relevante, regionale en branchegerichte sites, zoals lokale ondernemersverenigingen, nieuws- en vakwebsites en partners. Geen linkfarms of trucs, maar links die ook over een paar jaar nog waarde hebben.",
+        p: "Backlinks blijven een belangrijke rankingfactor. We verdienen links van relevante, regionale en branchegerichte sites, zoals nieuws- en vakwebsites en partners. Geen linkfarms of trucs, maar links die ook over een paar jaar nog waarde hebben.",
       },
       {
         h: "Lokale SEO en Google Bedrijfsprofiel",
@@ -64,7 +64,7 @@ export const LOCAL_LANDINGS: Record<string, Landing> = {
       },
       {
         h: "SEO uitbesteden aan een SEO-bureau in Venlo",
-        p: "Wil je je SEO uitbesteden aan een bureau dat dichtbij zit en zelf de handen uit de mouwen steekt? Vraag de gratis SEO-scan aan. Je ziet dan binnen een paar dagen waar je website staat in Google en in AI-antwoorden, en wat de eerste stappen zijn. Liever eerst even sparren? Bel of app Britt voor een vrijblijvend gesprek.",
+        p: "Wil je je SEO uitbesteden aan een bureau dat dichtbij zit en zelf de handen uit de mouwen steekt? Vraag de gratis SEO-scan aan. Je ziet dan waar je website staat in Google en in AI-antwoorden, en wat de eerste stappen zijn. Liever eerst even sparren? Bel of app Britt voor een vrijblijvend gesprek.",
       },
     ],
     faq: [
@@ -958,7 +958,7 @@ export const LOCAL_LANDINGS: Record<string, Landing> = {
       },
       {
         h: "Eén vaste specialist, geen accountmanager",
-        p: "Bij B. Analyzed werk je rechtstreeks met Britt Daemen. Zij bedenkt de strategie en voert hem zelf uit, ondersteund door een vaste copywriter en linkbuilder. Geen doorgeschoven tickets, geen junior die je account overneemt: je weet altijd wie er aan je site werkt en waarom.",
+        p: "Bij B. Analyzed werk je rechtstreeks met Britt Daemen. Zij bedenkt de strategie en voert hem zelf uit. Geen doorgeschoven tickets, geen junior die je account overneemt: je weet altijd wie er aan je site werkt en waarom.",
       },
       {
         h: "Hoe gaat ons SEO-bureau in Limburg te werk?",
@@ -974,7 +974,7 @@ export const LOCAL_LANDINGS: Record<string, Landing> = {
       },
       {
         h: "Linkbuilding in Limburg",
-        p: "We verdienen backlinks van relevante regionale en branchegerichte sites: lokale media, ondernemersverenigingen, vakwebsites en partners. Kwaliteit boven aantal, zodat de links ook over een paar jaar nog waarde hebben.",
+        p: "We verdienen backlinks van relevante regionale en branchegerichte sites: lokale media, vakwebsites en partners. Kwaliteit boven aantal, zodat de links ook over een paar jaar nog waarde hebben.",
       },
       {
         h: "Google Bedrijfsprofiel en reviews",
