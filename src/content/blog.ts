@@ -29,6 +29,218 @@ export type Post = {
 };
 
 export const POSTS: Record<string, Post> = {
+  "ai-rank-tracking-se-ranking-claude": {
+    "slug": "ai-rank-tracking-se-ranking-claude",
+    "title": "AI rank tracking in 2027: zo meet je AI-zichtbaarheid met SE Ranking en Claude",
+    "description": "Word je genoemd door ChatGPT en Gemini? Zo meet je AI-zichtbaarheid met SE Ranking, MCP en Claude, inclusief stappenplan en prijzen van tools.",
+    "date": "2026-12-03",
+    "tag": "AI & SEO",
+    "excerpt": "Noemt AI jouw bedrijf wanneer een klant om advies vraagt? Lees hoe wij SE Ranking via MCP koppelen aan Claude en hoe je in vijf stappen zelf meet.",
+    "image": "/assets/blog/ai-rank-tracking-se-ranking-claude/ai-rank-tracking-se-ranking-claude.webp",
+    "imageAlt": "AI rank tracking in 2027 met SE Ranking en Claude, B. Analyzed marketing",
+    "related": [
+      {
+        "label": "GEO: zichtbaar in ChatGPT en AI-zoekmachines",
+        "to": "/online-marketing/geo-optimalisatie/"
+      },
+      {
+        "label": "De 10 belangrijkste GEO-factoren",
+        "to": "/geo-factoren-gevonden-worden-door-ai/"
+      },
+      {
+        "label": "Gratis SEO- en GEO-scan",
+        "to": "/gratis-seo-scan/"
+      }
+    ],
+    "sections": [
+      {
+        "h": "Waarom AI-zichtbaarheid meten?",
+        "p": "Steeds meer mensen vragen ChatGPT, Gemini of Perplexity om een aanbeveling, of lezen het AI-antwoord boven de zoekresultaten van Google. Een goede positie in Google vertelt je dan maar een deel van het verhaal. Bij zoekmachineoptimalisatie hoort daarom een tweede vraag: noemt AI jouw bedrijf wanneer een klant om advies vraagt?\n\nBij B. Analyzed werken we met SE Ranking, dat we via MCP koppelen aan Claude. In dit artikel lees je wat die combinatie kan, hoe je zelf een meting opzet, welke cijfers ertoe doen en wat andere tools kosten.",
+        "links": [
+          {
+            "label": "Zoekmachineoptimalisatie door een SEO-expert",
+            "href": "/seo-expert/"
+          },
+          {
+            "label": "Online marketing bij B. Analyzed",
+            "href": "/online-marketing/"
+          }
+        ]
+      },
+      {
+        "h": "Wat is AI rank tracking?",
+        "p": "AI rank tracking is het structureel meten of, waar en hoe je merk voorkomt in antwoorden van AI-platforms. Je legt een vaste set vragen (prompts) vast, laat die regelmatig stellen en bekijkt welke merken en bronnen in de antwoorden staan.\n\nEen los antwoord zegt weinig. Stel dezelfde vraag twee keer en je kunt een andere lijst krijgen. Pas na een reeks metingen zie je een patroon."
+      },
+      {
+        "h": "SE Ranking: Google en AI-zichtbaarheid naast elkaar",
+        "p": "SE Ranking brengt zoekwoorden, posities, concurrenten, backlinks, technische audits en AI-zichtbaarheid samen. Zo kun je zien of een onderwerp waarop je in Google goed scoort, ook in AI-antwoorden terugkomt.\n\nVoor wie vooral AI-zichtbaarheid wil volgen, heeft SE Ranking daarnaast SE Visible. Volgens de prijspagina meet dit in ChatGPT, Google AI Overviews, Google AI Mode, Gemini en Copilot. Elke prompt wordt op alle platforms in je pakket gecontroleerd, zonder meerprijs per platform. Dat maakt de kosten goed te voorspellen.",
+        "links": [
+          {
+            "label": "SE Ranking",
+            "href": "https://seranking.com/"
+          },
+          {
+            "label": "SE Visible",
+            "href": "https://visible.seranking.com/"
+          },
+          {
+            "label": "Ahrefs-alternatieven in 2026 vergeleken",
+            "href": "/ahrefs-alternatieven-in-2026/"
+          }
+        ]
+      },
+      {
+        "h": "Wat voegen MCP en Claude toe?",
+        "p": "MCP staat voor Model Context Protocol: een open standaard, geïntroduceerd door Anthropic, waarmee je een AI-toepassing koppelt aan externe systemen. Claude is de AI-assistent van Anthropic. Met de koppeling haalt Claude gegevens op bij SE Ranking op het moment dat je een vraag stelt. Je hoeft dus geen exports te downloaden en in de chat te plakken.\n\nDe rolverdeling is belangrijk: SE Ranking levert de metingen, Claude helpt ze te analyseren. Via de koppeling kun je onder meer opvragen:",
+        "list": [
+          "Zoekwoorden: zoekvolume, moeilijkheidsgraad, verwante zoekwoorden en vragen.",
+          "Posities en concurrenten: waar jij en je concurrenten gevonden worden en waar de verschillen zitten.",
+          "Backlinks: verwijzende domeinen, ankerteksten en nieuwe of verloren links.",
+          "Techniek: de uitkomsten van een website-audit, per probleem en per pagina.",
+          "AI-zichtbaarheid: bij welke prompts je merk of website voorkomt."
+        ]
+      },
+      {
+        "h": "Voorbeelden van vragen aan Claude",
+        "p": "",
+        "list": [
+          "\"Op welke zoekwoorden staan we in de top 10 van Google, terwijl AI-antwoorden over hetzelfde onderwerp alleen concurrenten noemen?\"",
+          "\"Welke websites worden het vaakst als bron gebruikt bij onze prompts, en op welke daarvan ontbreken wij?\"",
+          "\"Welke pagina's met technische problemen horen bij onderwerpen waarop we in AI-antwoorden ontbreken?\""
+        ]
+      },
+      {
+        "h": "Waar moet je op letten?",
+        "p": "Claude kan cijfers verkeerd interpreteren. Leg belangrijke conclusies naast het rapport in SE Ranking en naast Google Search Console. Noem in je vraag altijd het domein, het land, de periode en de concurrenten. Volgens SE Ranking zit MCP-toegang in elk abonnement, maar de opgevraagde data gaat van je API-credits af. Via de koppeling kan Claude ook projectgegevens aanpassen of verwijderen, dus lees een actie na voordat je die goedkeurt.",
+        "links": [
+          {
+            "label": "SE Ranking over de MCP-koppeling",
+            "href": "https://seranking.com/mcp.html"
+          }
+        ]
+      },
+      {
+        "h": "In vijf stappen je AI-zichtbaarheid meten",
+        "p": "",
+        "list": [
+          "Verzamel echte klantvragen. Gebruik vragen uit offertegesprekken, e-mails en Search Console. \"Waar koop ik een massief eiken eettafel in Limburg?\" levert meer op dan alleen je merknaam.",
+          "Kies je platforms en concurrenten. Begin met de platforms die je klanten gebruiken en met een handvol directe concurrenten.",
+          "Meet enkele weken met dezelfde prompts. Verander je de vragen tussentijds, dan kun je de resultaten niet meer vergelijken.",
+          "Bekijk de bronnen achter de antwoorden. Noemt AI steeds dezelfde vergelijkingssite, vakpagina of concurrent? Dan weet je waar je zichtbaar wilt worden of welke informatie op je eigen site ontbreekt.",
+          "Verbeter en meet opnieuw. Pak eerst de onderwerpen aan die omzet kunnen opleveren en noteer wanneer je iets wijzigt."
+        ],
+        "ordered": true
+      },
+      {
+        "h": "Welke cijfers zijn belangrijk?",
+        "p": "",
+        "list": [
+          "Vermeldingspercentage (mention rate): in welk deel van de antwoorden word je genoemd? Bij 6 vermeldingen in 40 antwoorden is dat 15%.",
+          "Share of voice: jouw aandeel in alle vermeldingen van jou en je concurrenten. Zijn er 30 vermeldingen en zijn er 6 van jou, dan heb je 20%.",
+          "Bronvermeldingen: hoe vaak verwijst een antwoord naar je website? Een merk kan genoemd worden zonder link, en andersom.",
+          "Gemiddelde positie: op welke plek sta je als je genoemd wordt? Lees dit cijfer altijd samen met het vermeldingspercentage."
+        ],
+        "na": "Waarom de positie alleen weinig zegt, blijkt uit onderzoek van Ahrefs uit november 2026. Ahrefs volgde 15 prompts over de beste tools, 76 dagen lang op zeven AI-platforms. Een tool die twee dagen achter elkaar verscheen, hield in 36% van de gevallen dezelfde positie. De kleine groep tools die bijna altijd werd genoemd, kwam de volgende dag in 98% van de gevallen terug. Het onderzoek ging over tools, dus de percentages gelden niet automatisch voor bijvoorbeeld een lokale winkel of dienstverlener.",
+        "links": [
+          {
+            "label": "Bron: Ahrefs over AI rank tracking (november 2026)",
+            "href": "https://ahrefs.com/blog/ai-rank-tracking/"
+          }
+        ]
+      },
+      {
+        "h": "Wat kosten andere AI rank tracking tools?",
+        "p": "SE Ranking is onze keuze, maar er zijn alternatieven. Let bij het vergelijken op hoeveel platforms in de prijs zitten. Een laag bedrag per prompt kan betekenen dat je maar één platform meet. De prijzen hieronder zijn instapprijzen, gecontroleerd op 3 december 2026. Valuta en acties kunnen per locatie en moment verschillen.",
+        "table": {
+          "head": [
+            "Tool",
+            "Vanafprijs per maand",
+            "Inbegrepen",
+            "Let op"
+          ],
+          "rows": [
+            [
+              "SE Visible (SE Ranking)",
+              "$89, of $71 bij jaarbetaling",
+              "75 prompts, dagelijks op vijf platforms",
+              "Eén locatie per project in het instappakket"
+            ],
+            [
+              "Ahrefs Brand Radar",
+              "$50 voor eigen prompts",
+              "2.500 checks",
+              "Goed voor ongeveer 83 prompts per dag op één platform"
+            ],
+            [
+              "Nightwatch",
+              "€79 bij jaarbetaling",
+              "50 AI-prompts, 1.500 AI-antwoorden en 500 zoekwoorden",
+              "Vraag na hoe antwoorden over meerdere platforms worden geteld"
+            ],
+            [
+              "Otterly AI",
+              "€29",
+              "16 prompts, dagelijks op vier platforms",
+              "Het volgende pakket (120 prompts) kost €189"
+            ],
+            [
+              "Peec AI",
+              "$95",
+              "50 prompts, dagelijks op drie platforms naar keuze",
+              "Het volgende pakket (150 prompts) kost $245"
+            ],
+            [
+              "Rankscale",
+              "€99",
+              "1.200 credits, tot 4.800 AI-antwoorden",
+              "Het verbruik verschilt per AI-platform"
+            ]
+          ]
+        },
+        "na": "Grotere organisaties kunnen ook kijken naar Scrunch (vanaf $250 per maand) en Profound (prijs op aanvraag). Voor SEO voor het MKB is een kleine, goed gekozen set prompts meestal een logischer begin.",
+        "links": [
+          {
+            "label": "Prijzen Scrunch",
+            "href": "https://scrunch.com/pricing"
+          },
+          {
+            "label": "Prijzen Profound",
+            "href": "https://www.tryprofound.com/pricing"
+          },
+          {
+            "label": "SEO voor het MKB",
+            "href": "/seo-voor-mkb/"
+          }
+        ]
+      },
+      {
+        "h": "Van meten naar gevonden worden",
+        "p": "Een tool laat zien waar je ontbreekt. Daarna begint het werk: duidelijke pagina's die klantvragen beantwoorden, een technisch gezonde website en vermeldingen op sites die in jouw branche vertrouwd worden. Als online marketing bureau in Limburg helpen we je om van die gegevens een concreet plan te maken.\n\nWil je weten hoe je er nu voor staat? Vraag onze gratis SEO scan aan, bekijk de SEO tarieven of neem contact op met onze SEO specialisten in Limburg.",
+        "links": [
+          {
+            "label": "Online marketing bureau in Limburg",
+            "href": "/marketingbureau-limburg/"
+          },
+          {
+            "label": "Gratis SEO scan",
+            "href": "/gratis-seo-scan/"
+          },
+          {
+            "label": "SEO tarieven",
+            "href": "/tarieven-seo/"
+          },
+          {
+            "label": "Contact",
+            "href": "/contact/"
+          },
+          {
+            "label": "SEO specialisten in Limburg",
+            "href": "/seo-limburg/"
+          }
+        ]
+      }
+    ]
+  },
   "geo-factoren-gevonden-worden-door-ai": {
   "slug": "geo-factoren-gevonden-worden-door-ai",
   "title": "De 10 belangrijkste GEO-factoren voor zichtbaarheid in AI",

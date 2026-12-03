@@ -13,6 +13,10 @@ export const TWITTER_SITE = "@b_analyzed";
  * De controle hierop draait automatisch mee in de build (scripts/check-seo-meta.mjs).
  */
 export const SEO_META: Record<string, SeoEntry> = {
+  "/ai-rank-tracking-se-ranking-claude/": {
+    title: "AI rank tracking met SE Ranking, MCP en Claude | 2027",
+    description: "Word je genoemd door ChatGPT en Gemini? Zo meet je AI-zichtbaarheid met SE Ranking, MCP en Claude, inclusief stappenplan en prijzen van tools.",
+  },
   "/geo-factoren-gevonden-worden-door-ai/": {
     title: "10 GEO-factoren om gevonden te worden door AI | 2026",
     description: "Hoe word je geciteerd door ChatGPT, Perplexity en Gemini? De 10 GEO-factoren die het verschil maken, plus tips voor WordPress, Shopify en meten.",
