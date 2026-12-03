@@ -38,10 +38,33 @@ async function normalizeCatastrophicSsrResponse(response: Response): Promise<Res
   });
 }
 
+/**
+ * Permanente (301) normalisatie van paginapaden: kleine letters en een slash
+ * aan het eind. Zonder dit gaf de router een 307 voor `/seo-venlo` en een 200
+ * voor `/SEO-Venlo/`: een tijdelijke redirect geeft geen linkwaarde door en
+ * hoofdlettervarianten zijn duplicaten. Bestanden (met extensie), /api/ en
+ * interne paden (/_...) blijven ongemoeid.
+ */
+function canonicalPath(request: Request, url: URL): string | null {
+  if (request.method !== "GET" && request.method !== "HEAD") return null;
+  const path = url.pathname;
+  // "//host/pad" in een Location-header wijst naar een andere site: nooit doen.
+  // "/.well-known/" is nodig voor onder meer certificaatcontrole.
+  if (path === "/" || path.startsWith("//") || path.startsWith("/.")) return null;
+  if (path.startsWith("/api/") || path.startsWith("/_")) return null;
+  const last = path.slice(path.lastIndexOf("/") + 1);
+  if (last.includes(".")) return null;
+  let target = path.toLowerCase();
+  if (!target.endsWith("/")) target += "/";
+  if (target === path) return null;
+  return `${target}${url.search}`;
+}
+
 export default {
   async fetch(request: Request, env: unknown, ctx: unknown) {
     try {
-      const redirectTo = findRedirect(new URL(request.url));
+      const url = new URL(request.url);
+      const redirectTo = findRedirect(url) ?? canonicalPath(request, url);
       if (redirectTo) {
         return new Response(null, { status: 301, headers: { location: redirectTo } });
       }

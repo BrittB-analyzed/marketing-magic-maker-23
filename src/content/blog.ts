@@ -17,11 +17,15 @@ export type Post = {
   title: string;
   description: string;
   date: string;
+  /** Datum van de laatste inhoudelijke update (YYYY-MM-DD), voor dateModified. */
+  updated?: string;
   tag: string;
   excerpt: string;
   image?: string;
   imageAlt?: string;
   sections: PostSection[];
+  /** Dienst- of landingspagina's waar dit artikel naartoe linkt. */
+  related?: { label: string; to: string }[];
 };
 
 export const POSTS: Record<string, Post> = {
@@ -509,6 +513,54 @@ export const POSTS: Record<string, Post> = {
           "href": "https://ahrefs.com/blog/ai-overviews-reduce-clicks-update/"
         }
       ]
+    }
+  ]
+},
+  "top-10-zoekmachines-in-nederland-welke-zoekmachines-hebben-het-grootste-marktaandeel": {
+  "slug": "top-10-zoekmachines-in-nederland-welke-zoekmachines-hebben-het-grootste-marktaandeel",
+  "title": "Top 10 zoekmachines in Nederland en hun marktaandeel",
+  "description": "Welke zoekmachines worden in Nederland het meest gebruikt? De top 10 met marktaandeel (StatCounter, oktober 2026), plus de opkomst van AI-zoekmachines.",
+  "date": "2026-11-20",
+  "tag": "Zoekmachines",
+  "related": [
+    { "label": "GEO: zichtbaar in ChatGPT en AI-zoekmachines", "to": "/online-marketing/geo-optimalisatie/" },
+    { "label": "SEO uitbesteden aan een vaste specialist", "to": "/online-marketing/seo-uitbesteden/" },
+    { "label": "Ranken in Perplexity", "to": "/ranken-in-perplexity/" },
+    { "label": "Gratis SEO- en GEO-scan", "to": "/gratis-seo-scan/" }
+  ],
+  "excerpt": "Google heeft in Nederland bijna 90% marktaandeel, gevolgd door Bing, Yandex, DuckDuckGo, Yahoo en Ecosia. Daarnaast winnen AI-zoekmachines als ChatGPT en Perplexity terrein.",
+  "sections": [
+    {
+      "h": "Het korte antwoord",
+      "p": "De meest gebruikte zoekmachine in Nederland is Google, met 89,6% marktaandeel in oktober 2026 volgens StatCounter (alle apparaten). Daarna volgen Bing (4,6%), Yandex (2,4%), DuckDuckGo (1,5%), Yahoo (1,2%) en Ecosia (0,5%). Samen zijn die zes goed voor ruim 99% van het zoekverkeer dat StatCounter meet. Daarnaast groeit het gebruik van AI-zoekmachines zoals ChatGPT Search, Perplexity en Google AI Mode, die niet in deze cijfers zitten."
+    },
+    {
+      "h": "Welke zoekmachines zijn er? De top 10 voor Nederland",
+      "p": "1. Google (89,6%). 2. Bing (4,6%), de zoekmachine van Microsoft, standaard in Windows en Edge. 3. Yandex (2,4%), de Russische zoekmachine. 4. DuckDuckGo (1,5%), gericht op privacy. 5. Yahoo (1,2%), dat zijn resultaten grotendeels van Bing haalt. 6. Ecosia (0,5%), de Berlijnse zoekmachine die met zijn winst bomen plant. 7. Startpage, een van oorsprong Nederlandse privacyzoekmachine die Google-resultaten anoniem toont. 8. Brave Search, met een eigen index. 9. ChatGPT Search van OpenAI. 10. Perplexity, een AI-antwoordmachine met bronvermelding. De posities 7 tot en met 10 zijn te klein of te nieuw om betrouwbaar in procenten te meten."
+    },
+    {
+      "h": "Waarom Google zo dominant is",
+      "p": "Google is de standaardzoekmachine in Chrome, op Android-telefoons en via een betaalde afspraak ook in Safari op iPhones. De meeste Nederlanders veranderen die standaard nooit. Daarnaast is de Nederlandstalige index van Google groter en lokaal beter dan die van alternatieven, wat telt bij zoekopdrachten met een plaatsnaam zoals 'loodgieter Venlo'."
+    },
+    {
+      "h": "Bing is groter dan het lijkt",
+      "p": "Op desktop ligt het aandeel van Bing in Nederland flink hoger dan op mobiel, omdat Bing de standaard is in Windows en Edge. Bovendien leveren Bing-resultaten de basis voor Yahoo, DuckDuckGo en Ecosia, en voor de webzoekfunctie van ChatGPT. Wie goed vindbaar is in Bing, is dus ook zichtbaar in een reeks andere zoekmachines en AI-assistenten. Aanmelden bij Bing Webmaster Tools is daarom een snelle winst."
+    },
+    {
+      "h": "Privacyzoekmachines: DuckDuckGo, Startpage en Ecosia",
+      "p": "DuckDuckGo en Startpage slaan geen persoonlijke zoekgeschiedenis op en tonen geen gepersonaliseerde advertenties. Ecosia richt zich op duurzaamheid. Hun gezamenlijke aandeel is klein. Voor SEO hoef je voor deze zoekmachines weinig apart te doen: ze leunen op de indexen van Bing of Google."
+    },
+    {
+      "h": "AI-zoekmachines: de nieuwe concurrent",
+      "p": "Steeds meer mensen stellen hun vraag aan ChatGPT, Perplexity, Gemini of Google AI Mode in plaats van tien blauwe links door te klikken. Die systemen geven één antwoord en noemen daarbij een paar bronnen. Wie daar als bron verschijnt, krijgt bezoekers en vertrouwen; wie er niet in staat, wordt niet meer gezien. Dat vraagt om GEO (Generative Engine Optimization): heldere antwoorden bovenaan je pagina's, gestructureerde data en vermeldingen op sites die AI-modellen vertrouwen."
+    },
+    {
+      "h": "Wat betekent dit voor je SEO?",
+      "p": "Richt je eerst op Google: daar zit in Nederland bijna al het zoekverkeer. Zorg daarnaast dat je site in Bing Webmaster Tools staat, want via Bing ben je ook zichtbaar in Yahoo, DuckDuckGo, Ecosia en ChatGPT. Laat AI-crawlers zoals GPTBot, ClaudeBot en PerplexityBot toe in je robots.txt en schrijf je pagina's zo dat het antwoord in de eerste zinnen staat. Wil je weten hoe jouw site ervoor staat in Google en in AI-antwoorden? Vraag dan de gratis SEO- en GEO-scan van B. Analyzed aan."
+    },
+    {
+      "h": "Over de cijfers",
+      "p": "De percentages komen van StatCounter Global Stats (Netherlands, alle apparaten, oktober 2026). StatCounter meet het aandeel doorverwijzingen van zoekmachines naar websites, niet het aantal zoekopdrachten, en de cijfers schuiven per maand een paar tienden. AI-assistenten worden in deze meting niet als zoekmachine geteld."
     }
   ]
 },

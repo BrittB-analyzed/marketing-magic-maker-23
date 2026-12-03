@@ -5,6 +5,6 @@ import { LANDINGS } from "@/content/landings";
 const data = LANDINGS["seo-roermond"]!;
 
 export const Route = createFileRoute("/seo-roermond")({
-  head: () => landingHead(data),
+  head: () => landingHead(data, "/seo-roermond/"),
   component: () => <LandingPage data={data} />,
 });

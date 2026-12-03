@@ -4,6 +4,7 @@ import { SiteLayout } from "@/components/site/site-chrome";
 import { CtaBand, PageHero, Section } from "@/components/site/page-bits";
 import { POSTS, POST_LIST, type PostSection } from "@/content/blog";
 import { seoMetaWithFallback } from "@/data/seo-meta";
+import { articleSchema, breadcrumbSchema, graph } from "@/lib/schema";
 
 export const Route = createFileRoute("/$slug")({
   loader: ({ params }) => {
@@ -23,14 +24,24 @@ export const Route = createFileRoute("/$slug")({
       scripts: [
         {
           type: "application/ld+json",
-          children: JSON.stringify({
-            "@context": "https://schema.org",
-            "@type": "BlogPosting",
-            headline: post.title,
-            description: post.description,
-            datePublished: post.date,
-            author: { "@type": "Organization", name: "B. Analyzed" },
-          }),
+          children: graph(
+            {
+              ...articleSchema({
+                headline: post.title,
+                description: post.description,
+                path: `/${post.slug}/`,
+                datePublished: post.date,
+                dateModified: post.updated ?? post.date,
+                image: post.image,
+              }),
+              "@type": "BlogPosting",
+            },
+            breadcrumbSchema([
+              { name: "Home", path: "/" },
+              { name: "Blog", path: "/blog/" },
+              { name: post.title, path: `/${post.slug}/` },
+            ]),
+          ),
         },
       ],
     };
@@ -39,6 +50,14 @@ export const Route = createFileRoute("/$slug")({
   notFoundComponent: SlugNotFound,
   errorComponent: SlugNotFound,
 });
+
+/** Dienstpagina's onder elk artikel zonder eigen `related`, met beschrijvende ankertekst. */
+const STANDAARD_DIENSTLINKS = [
+  { label: "SEO uitbesteden aan een vaste specialist", to: "/online-marketing/seo-uitbesteden/" },
+  { label: "SEO-bureau in Venlo en Noord-Limburg", to: "/seo-venlo/" },
+  { label: "SEO-specialist voor heel Limburg", to: "/seo-limburg/" },
+  { label: "Gratis SEO- en GEO-scan", to: "/gratis-seo-scan/" },
+];
 
 function Article() {
   const { post } = Route.useLoaderData();
@@ -148,6 +167,16 @@ function Article() {
             </Link>
           </article>
           <aside className="h-fit rounded-2xl border border-brand-line bg-white p-8">
+            <p className="text-xs font-semibold uppercase tracking-[0.18em] text-brand-red">Hulp nodig?</p>
+            <ul className="mt-4 mb-8 space-y-3">
+              {(post.related ?? STANDAARD_DIENSTLINKS).map((r) => (
+                <li key={r.to}>
+                  <Link to={r.to} className="text-sm font-medium hover:text-brand-red">
+                    {r.label}
+                  </Link>
+                </li>
+              ))}
+            </ul>
             <p className="text-xs font-semibold uppercase tracking-[0.18em] text-brand-muted">Meer lezen</p>
             <ul className="mt-4 space-y-3">
               {POST_LIST.filter((p) => p.slug !== post.slug)

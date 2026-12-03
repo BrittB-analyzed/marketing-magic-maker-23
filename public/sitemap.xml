@@ -8,12 +8,17 @@
     <xhtml:link rel="alternate" hreflang="en-GB" href="https://b-analyzed.com/en/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://b-analyzed.com/en/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://b-analyzed.com/en/"/>
-    <lastmod>2026-11-01</lastmod>
+    <lastmod>2026-11-26</lastmod>
     <priority>1.0</priority>
   </url>
   <url>
     <loc>https://b-analyzed.com/1-positie-in-google-door-backlinks/</loc>
     <lastmod>2021-02-16</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://b-analyzed.com/agentic-seo-workflows-2026/</loc>
+    <lastmod>2026-11-16</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
@@ -38,7 +43,7 @@
   </url>
   <url>
     <loc>https://b-analyzed.com/blog/</loc>
-    <lastmod>2026-08-20</lastmod>
+    <lastmod>2026-11-26</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
@@ -252,6 +257,21 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://b-analyzed.com/en/services/seo/"/>
     <lastmod>2026-10-19</lastmod>
     <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://b-analyzed.com/geo-factoren-gevonden-worden-door-ai/</loc>
+    <lastmod>2026-11-26</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://b-analyzed.com/geo-specialist-limburg/</loc>
+    <lastmod>2026-11-25</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://b-analyzed.com/geo-specialist-venlo/</loc>
+    <lastmod>2026-11-25</lastmod>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://b-analyzed.com/gids-voor-een-goede-sitestructuur/</loc>
@@ -666,7 +686,7 @@
     <xhtml:link rel="alternate" hreflang="en-GB" href="https://b-analyzed.com/en/services/geo/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://b-analyzed.com/en/services/geo/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://b-analyzed.com/en/services/geo/"/>
-    <lastmod>2026-10-19</lastmod>
+    <lastmod>2026-11-25</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
@@ -833,7 +853,7 @@
   </url>
   <url>
     <loc>https://b-analyzed.com/seo-limburg/</loc>
-    <lastmod>2026-08-21</lastmod>
+    <lastmod>2026-11-25</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
@@ -850,6 +870,11 @@
     <loc>https://b-analyzed.com/seo-partner/</loc>
     <lastmod>2026-08-06</lastmod>
     <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://b-analyzed.com/seo-performance-meten-2026/</loc>
+    <lastmod>2026-11-25</lastmod>
+    <priority>0.5</priority>
   </url>
   <url>
     <loc>https://b-analyzed.com/seo-roermond/</loc>
@@ -888,7 +913,7 @@
   </url>
   <url>
     <loc>https://b-analyzed.com/seo-voor-mkb/</loc>
-    <lastmod>2026-08-30</lastmod>
+    <lastmod>2026-11-25</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
@@ -915,6 +940,11 @@
   <url>
     <loc>https://b-analyzed.com/technische-seo/</loc>
     <lastmod>2025-02-11</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://b-analyzed.com/top-10-zoekmachines-in-nederland-welke-zoekmachines-hebben-het-grootste-marktaandeel/</loc>
+    <lastmod>2026-11-20</lastmod>
     <priority>0.5</priority>
   </url>
   <url>

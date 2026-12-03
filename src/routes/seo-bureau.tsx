@@ -7,6 +7,6 @@ import { SEO_ROL_LINKS } from "@/data/interne-links";
 const data = LANDINGS["seo-bureau"]!;
 
 export const Route = createFileRoute("/seo-bureau")({
-  head: () => landingHead(data),
+  head: () => landingHead(data, "/seo-bureau/"),
   component: () => <LandingPage data={data} extra={<RelatedLinks className="bg-white" title="Andere ingangen tot hetzelfde werk" items={SEO_ROL_LINKS} />} />,
 });

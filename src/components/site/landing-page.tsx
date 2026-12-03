@@ -5,21 +5,41 @@ import { CtaBand, FaqBlock, PageHero, Section, SectionHeading, faqJsonLd } from 
 import { BrandIcon, type BrandIconName } from "./brand-icon";
 import type { Landing } from "@/content/landings";
 import { seoMetaWithFallback } from "@/data/seo-meta";
-import { graph, localBusinessSchema, personSchema } from "@/lib/schema";
+import { breadcrumbSchema, graph, localBusinessSchema, personSchema, serviceSchema } from "@/lib/schema";
 
 const SECTION_ICONS: BrandIconName[] = ["seo", "geo", "keywords", "content", "linkbuilding", "grafiek"];
 
+/** Naam voor schema en kruimelpad: de title zonder het merkachtervoegsel. */
+function schemaNaam(data: Landing) {
+  return data.title.replace(/\s*\|\s*B\. Analyzed\s*$/, "").split(" | ")[0].trim();
+}
+
 export function landingHead(data: Landing, path?: string) {
+  const scripts = [{ type: "application/ld+json", children: faqJsonLd(data.faq) }];
+  if (path) {
+    const naam = schemaNaam(data);
+    // Zonder prijs: het standaardbedrag in serviceSchema geldt niet voor elke
+    // dienst (linkbuilding, social media en losse tarieven wijken af).
+    const { offers: _offers, ...dienst } = serviceSchema({ name: naam, description: data.description, path });
+    scripts.push({
+      type: "application/ld+json",
+      children: graph(
+        dienst,
+        breadcrumbSchema([
+          { name: "Home", path: "/" },
+          { name: naam, path },
+        ]),
+      ),
+    });
+  }
+  // Pagina's met een antwoordblok krijgen ook de vestiging en Britt als
+  // persoon mee, zodat AI-zoekmachines naam, plaats en rol aan elkaar koppelen.
+  if (data.antwoord) {
+    scripts.push({ type: "application/ld+json", children: graph(localBusinessSchema(), personSchema()) });
+  }
   return {
     meta: seoMetaWithFallback(path ?? "", data.title, data.description),
-    scripts: [
-      { type: "application/ld+json", children: faqJsonLd(data.faq) },
-      // Pagina's met een antwoordblok krijgen ook de vestiging en Britt als
-      // persoon mee, zodat AI-zoekmachines naam, plaats en rol aan elkaar koppelen.
-      ...(data.antwoord
-        ? [{ type: "application/ld+json", children: graph(localBusinessSchema(), personSchema()) }]
-        : []),
-    ],
+    scripts,
   };
 }
 

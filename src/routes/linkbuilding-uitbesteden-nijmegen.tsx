@@ -5,6 +5,6 @@ import { LANDINGS } from "@/content/landings";
 const data = LANDINGS["linkbuilding-uitbesteden-nijmegen"]!;
 
 export const Route = createFileRoute("/linkbuilding-uitbesteden-nijmegen")({
-  head: () => landingHead(data),
+  head: () => landingHead(data, "/linkbuilding-uitbesteden-nijmegen/"),
   component: () => <LandingPage data={data} />,
 });

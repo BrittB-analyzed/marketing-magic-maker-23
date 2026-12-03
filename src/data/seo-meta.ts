@@ -58,19 +58,19 @@ export const SEO_META: Record<string, SeoEntry> = {
     description: "SEO-bureau voor Rotterdamse ondernemers. Een vaste specialist, maandelijkse video-rapportage en 15 jaar ervaring. Beoordeeld met een 9,8 uit 48 reviews.",
   },
   "/seo-nijmegen/": {
-    title: "SEO Nijmegen | SEO-specialist met 9,8 uit 48 reviews",
+    title: "SEO Nijmegen | SEO-bureau en specialist in Nijmegen",
     description: "SEO in Nijmegen met een vast aanspreekpunt en 15 jaar ervaring. Elke maand een video waarin je ziet wat er is gedaan en wat het opleverde. Audit vanaf 599 euro.",
   },
   "/seo-maastricht/": {
-    title: "SEO Bureau Maastricht | Vaste specialist, 9,8 score",
+    title: "SEO Maastricht | SEO-bureau en specialist in Maastricht",
     description: "SEO-bureau in Maastricht met 15 jaar ervaring en een 9,8 uit 48 reviews. Geen accountmanager maar een vaste specialist die je strategie bedenkt en uitvoert.",
   },
   "/marketingbureau-limburg/": {
-    title: "Online Marketing Bureau Limburg | 9,8 uit 48 reviews",
+    title: "Marketingbureau Limburg | Online marketing bureau",
     description: "Marketingbureau in Limburg voor SEO, Google Ads en conversie-optimalisatie. 15 jaar ervaring, 9,8 uit 48 reviews en een vast aanspreekpunt. Vraag je scan aan.",
   },
   "/online-marketing-venlo/": {
-    title: "Online Marketing Bureau Venlo | SEO, Google Ads & CRO",
+    title: "Online Marketing Venlo | Bureau voor SEO, Ads & CRO",
     description: "Online marketingbureau in Venlo met 15 jaar ervaring en een 9,8 uit 48 reviews. SEO, Google Ads en CRO bij een vast aanspreekpunt, vanaf 999 euro per maand.",
   },
   "/seo-voor-mkb/": {

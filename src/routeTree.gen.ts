@@ -15,6 +15,8 @@ import { Route as AlgemeneVoorwaardenOnlineMarketingRouteImport } from './routes
 import { Route as BlogRouteImport } from './routes/blog'
 import { Route as ContactRouteImport } from './routes/contact'
 import { Route as DisclaimerRouteImport } from './routes/disclaimer'
+import { Route as GeoSpecialistLimburgRouteImport } from './routes/geo-specialist-limburg'
+import { Route as GeoSpecialistVenloRouteImport } from './routes/geo-specialist-venlo'
 import { Route as GratisAiScanRouteImport } from './routes/gratis-ai-scan'
 import { Route as GratisSeoScanRouteImport } from './routes/gratis-seo-scan'
 import { Route as KlantwaarderingenRouteImport } from './routes/klantwaarderingen'
@@ -53,14 +55,11 @@ import { Route as SeoRoermondRouteImport } from './routes/seo-roermond'
 import { Route as SeoRotterdamRouteImport } from './routes/seo-rotterdam'
 import { Route as SeoScoreRouteImport } from './routes/seo-score'
 import { Route as SeoVenloRouteImport } from './routes/seo-venlo'
-import { Route as GeoSpecialistLimburgRouteImport } from './routes/geo-specialist-limburg'
-import { Route as GeoSpecialistVenloRouteImport } from './routes/geo-specialist-venlo'
 import { Route as SeoVenrayRouteImport } from './routes/seo-venray'
 import { Route as SeoVoorMkbRouteImport } from './routes/seo-voor-mkb'
 import { Route as TarievenLinkbuildingRouteImport } from './routes/tarieven-linkbuilding'
 import { Route as TarievenSeoRouteImport } from './routes/tarieven-seo'
 import { Route as TarievenSocialMediaRouteImport } from './routes/tarieven-social-media'
-import { Route as Top10ZoekmachinesInNederlandWelkeZoekmachinesHebbenHetGrootsteMarktaandeelRouteImport } from './routes/top-10-zoekmachines-in-nederland-welke-zoekmachines-hebben-het-grootste-marktaandeel'
 import { Route as Top20GratisOnlineBedrijvengidsenVanNederland2RouteImport } from './routes/top-20-gratis-online-bedrijvengidsen-van-nederland-2'
 import { Route as VeelgesteldeVragenRouteImport } from './routes/veelgestelde-vragen'
 import { Route as WatKostEenWebsiteLatenBouwenRouteImport } from './routes/wat-kost-een-website-laten-bouwen'
@@ -129,6 +128,16 @@ const ContactRoute = ContactRouteImport.update({
 const DisclaimerRoute = DisclaimerRouteImport.update({
   id: '/disclaimer',
   path: '/disclaimer',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const GeoSpecialistLimburgRoute = GeoSpecialistLimburgRouteImport.update({
+  id: '/geo-specialist-limburg',
+  path: '/geo-specialist-limburg',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const GeoSpecialistVenloRoute = GeoSpecialistVenloRouteImport.update({
+  id: '/geo-specialist-venlo',
+  path: '/geo-specialist-venlo',
   getParentRoute: () => rootRouteImport,
 } as any)
 const GratisAiScanRoute = GratisAiScanRouteImport.update({
@@ -327,16 +336,6 @@ const SeoVenloRoute = SeoVenloRouteImport.update({
   path: '/seo-venlo',
   getParentRoute: () => rootRouteImport,
 } as any)
-const GeoSpecialistLimburgRoute = GeoSpecialistLimburgRouteImport.update({
-  id: '/geo-specialist-limburg',
-  path: '/geo-specialist-limburg',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const GeoSpecialistVenloRoute = GeoSpecialistVenloRouteImport.update({
-  id: '/geo-specialist-venlo',
-  path: '/geo-specialist-venlo',
-  getParentRoute: () => rootRouteImport,
-} as any)
 const SeoVenrayRoute = SeoVenrayRouteImport.update({
   id: '/seo-venray',
   path: '/seo-venray',
@@ -362,14 +361,6 @@ const TarievenSocialMediaRoute = TarievenSocialMediaRouteImport.update({
   path: '/tarieven-social-media',
   getParentRoute: () => rootRouteImport,
 } as any)
-const Top10ZoekmachinesInNederlandWelkeZoekmachinesHebbenHetGrootsteMarktaandeelRoute =
-  Top10ZoekmachinesInNederlandWelkeZoekmachinesHebbenHetGrootsteMarktaandeelRouteImport.update(
-    {
-      id: '/top-10-zoekmachines-in-nederland-welke-zoekmachines-hebben-het-grootste-marktaandeel',
-      path: '/top-10-zoekmachines-in-nederland-welke-zoekmachines-hebben-het-grootste-marktaandeel',
-      getParentRoute: () => rootRouteImport,
-    } as any,
-  )
 const Top20GratisOnlineBedrijvengidsenVanNederland2Route =
   Top20GratisOnlineBedrijvengidsenVanNederland2RouteImport.update({
     id: '/top-20-gratis-online-bedrijvengidsen-van-nederland-2',
@@ -586,6 +577,8 @@ export interface FileRoutesByFullPath {
   '/blog': typeof BlogRoute
   '/contact': typeof ContactRoute
   '/disclaimer': typeof DisclaimerRoute
+  '/geo-specialist-limburg': typeof GeoSpecialistLimburgRoute
+  '/geo-specialist-venlo': typeof GeoSpecialistVenloRoute
   '/gratis-ai-scan': typeof GratisAiScanRoute
   '/gratis-seo-scan': typeof GratisSeoScanRoute
   '/klantwaarderingen': typeof KlantwaarderingenRoute
@@ -624,14 +617,11 @@ export interface FileRoutesByFullPath {
   '/seo-rotterdam': typeof SeoRotterdamRoute
   '/seo-score': typeof SeoScoreRoute
   '/seo-venlo': typeof SeoVenloRoute
-  '/geo-specialist-limburg': typeof GeoSpecialistLimburgRoute
-  '/geo-specialist-venlo': typeof GeoSpecialistVenloRoute
   '/seo-venray': typeof SeoVenrayRoute
   '/seo-voor-mkb': typeof SeoVoorMkbRoute
   '/tarieven-linkbuilding': typeof TarievenLinkbuildingRoute
   '/tarieven-seo': typeof TarievenSeoRoute
   '/tarieven-social-media': typeof TarievenSocialMediaRoute
-  '/top-10-zoekmachines-in-nederland-welke-zoekmachines-hebben-het-grootste-marktaandeel': typeof Top10ZoekmachinesInNederlandWelkeZoekmachinesHebbenHetGrootsteMarktaandeelRoute
   '/top-20-gratis-online-bedrijvengidsen-van-nederland-2': typeof Top20GratisOnlineBedrijvengidsenVanNederland2Route
   '/veelgestelde-vragen': typeof VeelgesteldeVragenRoute
   '/wat-kost-een-website-laten-bouwen': typeof WatKostEenWebsiteLatenBouwenRoute
@@ -678,6 +668,8 @@ export interface FileRoutesByTo {
   '/blog': typeof BlogRoute
   '/contact': typeof ContactRoute
   '/disclaimer': typeof DisclaimerRoute
+  '/geo-specialist-limburg': typeof GeoSpecialistLimburgRoute
+  '/geo-specialist-venlo': typeof GeoSpecialistVenloRoute
   '/gratis-ai-scan': typeof GratisAiScanRoute
   '/gratis-seo-scan': typeof GratisSeoScanRoute
   '/klantwaarderingen': typeof KlantwaarderingenRoute
@@ -716,14 +708,11 @@ export interface FileRoutesByTo {
   '/seo-rotterdam': typeof SeoRotterdamRoute
   '/seo-score': typeof SeoScoreRoute
   '/seo-venlo': typeof SeoVenloRoute
-  '/geo-specialist-limburg': typeof GeoSpecialistLimburgRoute
-  '/geo-specialist-venlo': typeof GeoSpecialistVenloRoute
   '/seo-venray': typeof SeoVenrayRoute
   '/seo-voor-mkb': typeof SeoVoorMkbRoute
   '/tarieven-linkbuilding': typeof TarievenLinkbuildingRoute
   '/tarieven-seo': typeof TarievenSeoRoute
   '/tarieven-social-media': typeof TarievenSocialMediaRoute
-  '/top-10-zoekmachines-in-nederland-welke-zoekmachines-hebben-het-grootste-marktaandeel': typeof Top10ZoekmachinesInNederlandWelkeZoekmachinesHebbenHetGrootsteMarktaandeelRoute
   '/top-20-gratis-online-bedrijvengidsen-van-nederland-2': typeof Top20GratisOnlineBedrijvengidsenVanNederland2Route
   '/veelgestelde-vragen': typeof VeelgesteldeVragenRoute
   '/wat-kost-een-website-laten-bouwen': typeof WatKostEenWebsiteLatenBouwenRoute
@@ -771,6 +760,8 @@ export interface FileRoutesById {
   '/blog': typeof BlogRoute
   '/contact': typeof ContactRoute
   '/disclaimer': typeof DisclaimerRoute
+  '/geo-specialist-limburg': typeof GeoSpecialistLimburgRoute
+  '/geo-specialist-venlo': typeof GeoSpecialistVenloRoute
   '/gratis-ai-scan': typeof GratisAiScanRoute
   '/gratis-seo-scan': typeof GratisSeoScanRoute
   '/klantwaarderingen': typeof KlantwaarderingenRoute
@@ -809,14 +800,11 @@ export interface FileRoutesById {
   '/seo-rotterdam': typeof SeoRotterdamRoute
   '/seo-score': typeof SeoScoreRoute
   '/seo-venlo': typeof SeoVenloRoute
-  '/geo-specialist-limburg': typeof GeoSpecialistLimburgRoute
-  '/geo-specialist-venlo': typeof GeoSpecialistVenloRoute
   '/seo-venray': typeof SeoVenrayRoute
   '/seo-voor-mkb': typeof SeoVoorMkbRoute
   '/tarieven-linkbuilding': typeof TarievenLinkbuildingRoute
   '/tarieven-seo': typeof TarievenSeoRoute
   '/tarieven-social-media': typeof TarievenSocialMediaRoute
-  '/top-10-zoekmachines-in-nederland-welke-zoekmachines-hebben-het-grootste-marktaandeel': typeof Top10ZoekmachinesInNederlandWelkeZoekmachinesHebbenHetGrootsteMarktaandeelRoute
   '/top-20-gratis-online-bedrijvengidsen-van-nederland-2': typeof Top20GratisOnlineBedrijvengidsenVanNederland2Route
   '/veelgestelde-vragen': typeof VeelgesteldeVragenRoute
   '/wat-kost-een-website-laten-bouwen': typeof WatKostEenWebsiteLatenBouwenRoute
@@ -865,6 +853,8 @@ export interface FileRouteTypes {
     | '/blog'
     | '/contact'
     | '/disclaimer'
+    | '/geo-specialist-limburg'
+    | '/geo-specialist-venlo'
     | '/gratis-ai-scan'
     | '/gratis-seo-scan'
     | '/klantwaarderingen'
@@ -903,14 +893,11 @@ export interface FileRouteTypes {
     | '/seo-rotterdam'
     | '/seo-score'
     | '/seo-venlo'
-    | '/geo-specialist-limburg'
-    | '/geo-specialist-venlo'
     | '/seo-venray'
     | '/seo-voor-mkb'
     | '/tarieven-linkbuilding'
     | '/tarieven-seo'
     | '/tarieven-social-media'
-    | '/top-10-zoekmachines-in-nederland-welke-zoekmachines-hebben-het-grootste-marktaandeel'
     | '/top-20-gratis-online-bedrijvengidsen-van-nederland-2'
     | '/veelgestelde-vragen'
     | '/wat-kost-een-website-laten-bouwen'
@@ -957,6 +944,8 @@ export interface FileRouteTypes {
     | '/blog'
     | '/contact'
     | '/disclaimer'
+    | '/geo-specialist-limburg'
+    | '/geo-specialist-venlo'
     | '/gratis-ai-scan'
     | '/gratis-seo-scan'
     | '/klantwaarderingen'
@@ -995,14 +984,11 @@ export interface FileRouteTypes {
     | '/seo-rotterdam'
     | '/seo-score'
     | '/seo-venlo'
-    | '/geo-specialist-limburg'
-    | '/geo-specialist-venlo'
     | '/seo-venray'
     | '/seo-voor-mkb'
     | '/tarieven-linkbuilding'
     | '/tarieven-seo'
     | '/tarieven-social-media'
-    | '/top-10-zoekmachines-in-nederland-welke-zoekmachines-hebben-het-grootste-marktaandeel'
     | '/top-20-gratis-online-bedrijvengidsen-van-nederland-2'
     | '/veelgestelde-vragen'
     | '/wat-kost-een-website-laten-bouwen'
@@ -1049,6 +1035,8 @@ export interface FileRouteTypes {
     | '/blog'
     | '/contact'
     | '/disclaimer'
+    | '/geo-specialist-limburg'
+    | '/geo-specialist-venlo'
     | '/gratis-ai-scan'
     | '/gratis-seo-scan'
     | '/klantwaarderingen'
@@ -1087,14 +1075,11 @@ export interface FileRouteTypes {
     | '/seo-rotterdam'
     | '/seo-score'
     | '/seo-venlo'
-    | '/geo-specialist-limburg'
-    | '/geo-specialist-venlo'
     | '/seo-venray'
     | '/seo-voor-mkb'
     | '/tarieven-linkbuilding'
     | '/tarieven-seo'
     | '/tarieven-social-media'
-    | '/top-10-zoekmachines-in-nederland-welke-zoekmachines-hebben-het-grootste-marktaandeel'
     | '/top-20-gratis-online-bedrijvengidsen-van-nederland-2'
     | '/veelgestelde-vragen'
     | '/wat-kost-een-website-laten-bouwen'
@@ -1142,6 +1127,8 @@ export interface RootRouteChildren {
   BlogRoute: typeof BlogRoute
   ContactRoute: typeof ContactRoute
   DisclaimerRoute: typeof DisclaimerRoute
+  GeoSpecialistLimburgRoute: typeof GeoSpecialistLimburgRoute
+  GeoSpecialistVenloRoute: typeof GeoSpecialistVenloRoute
   GratisAiScanRoute: typeof GratisAiScanRoute
   GratisSeoScanRoute: typeof GratisSeoScanRoute
   KlantwaarderingenRoute: typeof KlantwaarderingenRoute
@@ -1180,14 +1167,11 @@ export interface RootRouteChildren {
   SeoRotterdamRoute: typeof SeoRotterdamRoute
   SeoScoreRoute: typeof SeoScoreRoute
   SeoVenloRoute: typeof SeoVenloRoute
-  GeoSpecialistLimburgRoute: typeof GeoSpecialistLimburgRoute
-  GeoSpecialistVenloRoute: typeof GeoSpecialistVenloRoute
   SeoVenrayRoute: typeof SeoVenrayRoute
   SeoVoorMkbRoute: typeof SeoVoorMkbRoute
   TarievenLinkbuildingRoute: typeof TarievenLinkbuildingRoute
   TarievenSeoRoute: typeof TarievenSeoRoute
   TarievenSocialMediaRoute: typeof TarievenSocialMediaRoute
-  Top10ZoekmachinesInNederlandWelkeZoekmachinesHebbenHetGrootsteMarktaandeelRoute: typeof Top10ZoekmachinesInNederlandWelkeZoekmachinesHebbenHetGrootsteMarktaandeelRoute
   Top20GratisOnlineBedrijvengidsenVanNederland2Route: typeof Top20GratisOnlineBedrijvengidsenVanNederland2Route
   VeelgesteldeVragenRoute: typeof VeelgesteldeVragenRoute
   WatKostEenWebsiteLatenBouwenRoute: typeof WatKostEenWebsiteLatenBouwenRoute
@@ -1270,6 +1254,20 @@ declare module '@tanstack/react-router' {
       path: '/disclaimer'
       fullPath: '/disclaimer'
       preLoaderRoute: typeof DisclaimerRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/geo-specialist-limburg': {
+      id: '/geo-specialist-limburg'
+      path: '/geo-specialist-limburg'
+      fullPath: '/geo-specialist-limburg'
+      preLoaderRoute: typeof GeoSpecialistLimburgRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/geo-specialist-venlo': {
+      id: '/geo-specialist-venlo'
+      path: '/geo-specialist-venlo'
+      fullPath: '/geo-specialist-venlo'
+      preLoaderRoute: typeof GeoSpecialistVenloRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/gratis-ai-scan': {
@@ -1538,20 +1536,6 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof SeoVenloRouteImport
       parentRoute: typeof rootRouteImport
     }
-    '/geo-specialist-limburg': {
-      id: '/geo-specialist-limburg'
-      path: '/geo-specialist-limburg'
-      fullPath: '/geo-specialist-limburg'
-      preLoaderRoute: typeof GeoSpecialistLimburgRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/geo-specialist-venlo': {
-      id: '/geo-specialist-venlo'
-      path: '/geo-specialist-venlo'
-      fullPath: '/geo-specialist-venlo'
-      preLoaderRoute: typeof GeoSpecialistVenloRouteImport
-      parentRoute: typeof rootRouteImport
-    }
     '/seo-venray': {
       id: '/seo-venray'
       path: '/seo-venray'
@@ -1585,13 +1569,6 @@ declare module '@tanstack/react-router' {
       path: '/tarieven-social-media'
       fullPath: '/tarieven-social-media'
       preLoaderRoute: typeof TarievenSocialMediaRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/top-10-zoekmachines-in-nederland-welke-zoekmachines-hebben-het-grootste-marktaandeel': {
-      id: '/top-10-zoekmachines-in-nederland-welke-zoekmachines-hebben-het-grootste-marktaandeel'
-      path: '/top-10-zoekmachines-in-nederland-welke-zoekmachines-hebben-het-grootste-marktaandeel'
-      fullPath: '/top-10-zoekmachines-in-nederland-welke-zoekmachines-hebben-het-grootste-marktaandeel'
-      preLoaderRoute: typeof Top10ZoekmachinesInNederlandWelkeZoekmachinesHebbenHetGrootsteMarktaandeelRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/top-20-gratis-online-bedrijvengidsen-van-nederland-2': {
@@ -1871,6 +1848,8 @@ const rootRouteChildren: RootRouteChildren = {
   BlogRoute: BlogRoute,
   ContactRoute: ContactRoute,
   DisclaimerRoute: DisclaimerRoute,
+  GeoSpecialistLimburgRoute: GeoSpecialistLimburgRoute,
+  GeoSpecialistVenloRoute: GeoSpecialistVenloRoute,
   GratisAiScanRoute: GratisAiScanRoute,
   GratisSeoScanRoute: GratisSeoScanRoute,
   KlantwaarderingenRoute: KlantwaarderingenRoute,
@@ -1910,15 +1889,11 @@ const rootRouteChildren: RootRouteChildren = {
   SeoRotterdamRoute: SeoRotterdamRoute,
   SeoScoreRoute: SeoScoreRoute,
   SeoVenloRoute: SeoVenloRoute,
-  GeoSpecialistLimburgRoute: GeoSpecialistLimburgRoute,
-  GeoSpecialistVenloRoute: GeoSpecialistVenloRoute,
   SeoVenrayRoute: SeoVenrayRoute,
   SeoVoorMkbRoute: SeoVoorMkbRoute,
   TarievenLinkbuildingRoute: TarievenLinkbuildingRoute,
   TarievenSeoRoute: TarievenSeoRoute,
   TarievenSocialMediaRoute: TarievenSocialMediaRoute,
-  Top10ZoekmachinesInNederlandWelkeZoekmachinesHebbenHetGrootsteMarktaandeelRoute:
-    Top10ZoekmachinesInNederlandWelkeZoekmachinesHebbenHetGrootsteMarktaandeelRoute,
   Top20GratisOnlineBedrijvengidsenVanNederland2Route:
     Top20GratisOnlineBedrijvengidsenVanNederland2Route,
   VeelgesteldeVragenRoute: VeelgesteldeVragenRoute,
