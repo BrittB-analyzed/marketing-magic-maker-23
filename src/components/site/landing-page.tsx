@@ -5,7 +5,8 @@ import { CtaBand, FaqBlock, PageHero, Section, SectionHeading, faqJsonLd } from 
 import { BrandIcon, type BrandIconName } from "./brand-icon";
 import type { Landing } from "@/content/landings";
 import { seoMetaWithFallback } from "@/data/seo-meta";
-import { breadcrumbSchema, graph, localBusinessSchema, personSchema, serviceSchema } from "@/lib/schema";
+import { breadcrumbSchema, graph, localBusinessSchema, personSchema, productReviewSchema, serviceSchema } from "@/lib/schema";
+import { ReviewsSection } from "./reviews";
 
 const SECTION_ICONS: BrandIconName[] = ["seo", "geo", "keywords", "content", "linkbuilding", "grafiek"];
 
@@ -14,7 +15,7 @@ function schemaNaam(data: Landing) {
   return data.title.replace(/\s*\|\s*B\. Analyzed\s*$/, "").split(" | ")[0].trim();
 }
 
-export function landingHead(data: Landing, path?: string) {
+export function landingHead(data: Landing, path?: string, opts?: { reviewSnippet?: boolean }) {
   const scripts = [{ type: "application/ld+json", children: faqJsonLd(data.faq) }];
   if (path) {
     const naam = schemaNaam(data);
@@ -29,6 +30,7 @@ export function landingHead(data: Landing, path?: string) {
           { name: "Home", path: "/" },
           { name: naam, path },
         ]),
+        ...(opts?.reviewSnippet ? [productReviewSchema({ name: naam, description: data.description, path })] : []),
       ),
     });
   }
@@ -43,7 +45,7 @@ export function landingHead(data: Landing, path?: string) {
   };
 }
 
-export function LandingPage({ data, extra }: { data: Landing; extra?: React.ReactNode }) {
+export function LandingPage({ data, extra, reviews }: { data: Landing; extra?: React.ReactNode; reviews?: boolean }) {
   return (
     <SiteLayout>
       <PageHero eyebrow={data.eyebrow} title={data.h1} intro={data.intro} />
@@ -98,6 +100,7 @@ export function LandingPage({ data, extra }: { data: Landing; extra?: React.Reac
           </aside>
         </div>
       </Section>
+      {reviews && <ReviewsSection initial={3} linkToAll />}
       {extra}
       <FaqBlock items={data.faq} />
       <CtaBand />

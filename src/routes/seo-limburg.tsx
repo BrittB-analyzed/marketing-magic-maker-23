@@ -11,8 +11,8 @@ const NIET_LIMBURG = new Set(["/seo-limburg/", "/seo-nijmegen/", "/seo-eindhoven
 const LIMBURG_LINKS = REGIO_LINKS.filter((l) => !NIET_LIMBURG.has(l.to));
 
 export const Route = createFileRoute("/seo-limburg")({
-  head: () => landingHead(data, "/seo-limburg/"),
-  component: () => <LandingPage data={data} extra={(
+  head: () => landingHead(data, "/seo-limburg/", { reviewSnippet: true }),
+  component: () => <LandingPage data={data} reviews extra={(
     <>
       <RelatedLinks className="bg-white" title="SEO en GEO per plaats in Limburg" items={LIMBURG_LINKS} />
       <RelatedLinks title="Linkbuilding in jouw regio" items={LINKBUILDING_REGIO_LINKS} />

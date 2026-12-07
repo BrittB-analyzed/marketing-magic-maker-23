@@ -5,6 +5,7 @@
 
 import { AUTEUR, ORGANISATIE, SITE_URL, VAKGEBIEDEN, WERKGEBIED } from "@/data/organisatie";
 import { BEDRIJFSCIJFERS } from "@/data/bedrijfscijfers";
+import { REVIEWS } from "@/content/reviews";
 
 const ORG_ID = `${SITE_URL}/#organisatie`;
 
@@ -135,6 +136,43 @@ export function serviceSchema({
       url: abs("/tarieven-seo/"),
       availability: "https://schema.org/InStock",
     },
+  };
+}
+
+/**
+ * Test (dec 2026): Product-markup met beoordelingen op een paar dienstpagina's,
+ * zodat Google reviewsterren in het zoekresultaat kan tonen. Reviews op
+ * Organization/LocalBusiness toont Google niet ("self-serving"). Dit valt
+ * formeel buiten Googles richtlijnen voor review snippets: bij een handmatige
+ * actie of zonder resultaat deze functie weer van de pagina's halen.
+ * Voorwaarde: de reviews staan ook zichtbaar op de pagina (ReviewsSection).
+ */
+export function productReviewSchema({
+  name,
+  description,
+  path,
+}: {
+  name: string;
+  description: string;
+  path: string;
+}) {
+  const reviews = REVIEWS.filter((r) => r.quote).slice(0, 3);
+  return {
+    "@type": "Product",
+    "@id": `${abs(path)}#product`,
+    name,
+    description,
+    url: abs(path),
+    image: ORGANISATIE.logo,
+    brand: { "@type": "Brand", name: ORGANISATIE.naam },
+    aggregateRating,
+    review: reviews.map((r) => ({
+      "@type": "Review",
+      name: r.title,
+      reviewBody: r.quote,
+      author: { "@type": r.url ? "Organization" : "Person", name: r.name },
+      reviewRating: { "@type": "Rating", ratingValue: "5", bestRating: "5", worstRating: "1" },
+    })),
   };
 }
 

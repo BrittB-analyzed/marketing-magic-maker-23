@@ -4,6 +4,10 @@ import { SiteLayout } from "@/components/site/site-chrome";
 import { ServicePage } from "@/components/site/service-page";
 import { RelatedLinks, faqJsonLd } from "@/components/site/page-bits";
 import { KENNISBANK_SEO_LINKS, SEO_ROL_LINKS } from "@/data/interne-links";
+import { ReviewsSection } from "@/components/site/reviews";
+import { graph, productReviewSchema } from "@/lib/schema";
+
+const PAD = "/online-marketing/seo-uitbesteden/";
 
 const FAQ = [
   {
@@ -27,7 +31,19 @@ const FAQ = [
 export const Route = createFileRoute("/online-marketing/seo-uitbesteden")({
   head: () => ({
     meta: seoMeta('/online-marketing/seo-uitbesteden/', { ogType: 'article', twitterCard: 'summary' }),
-    scripts: [{ type: "application/ld+json", children: faqJsonLd(FAQ) }],
+    scripts: [
+      { type: "application/ld+json", children: faqJsonLd(FAQ) },
+      {
+        type: "application/ld+json",
+        children: graph(
+          productReviewSchema({
+            name: "SEO uitbesteden",
+            description: "SEO uitbesteden aan één vaste specialist: techniek, content en autoriteit, met elke maand een video met wat het opleverde. Vanaf € 999,- per maand.",
+            path: PAD,
+          }),
+        ),
+      },
+    ],
   }),
   component: () => (
     <SiteLayout>
@@ -66,6 +82,7 @@ export const Route = createFileRoute("/online-marketing/seo-uitbesteden")({
         ]}
         extra={
           <>
+            <ReviewsSection initial={3} linkToAll />
             <RelatedLinks
               className="bg-white"
               title="Zoek je een specialist, een bureau of alleen advies?"
