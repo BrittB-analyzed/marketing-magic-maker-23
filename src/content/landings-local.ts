@@ -6,7 +6,7 @@ export const LOCAL_LANDINGS: Record<string, Landing> = {
     h1: "SEO Venlo – behaal meer online rendement met een SEO specialist!",
     title: "SEO Venlo: SEO-bureau voor Noord-Limburg | B. Analyzed",
     description: "SEO Venlo nodig? Meer zichtbaarheid, top 3-posities in Google en meer leads. Ook zichtbaar in ChatGPT en Gemini. Audit vanaf € 599,-.",
-    intro: "SEO in Venlo betekent dat jouw website bovenaan komt in Google wanneer mensen in Venlo, Blerick, Tegelen en de rest van Noord-Limburg zoeken naar wat jij aanbiedt. B. Analyzed is een SEO-bureau uit Venlo met 15 jaar ervaring, een 9,8 uit 48 Google-reviews en één vast aanspreekpunt: Britt Daemen, die de strategie bedenkt én zelf uitvoert. We zorgen dat je gevonden wordt in Google, in Google Maps en als bron in AI-antwoorden van ChatGPT en Gemini.",
+    intro: "SEO in Venlo betekent dat jouw website bovenaan komt in Google wanneer mensen in Venlo, Blerick, Tegelen en de rest van Noord-Limburg zoeken naar wat jij aanbiedt. B. Analyzed is een SEO-bureau uit Venlo met 15 jaar ervaring, een 9,8 uit 50 Google-reviews en één vast aanspreekpunt: Britt Daemen, die de strategie bedenkt én zelf uitvoert. We zorgen dat je gevonden wordt in Google, in Google Maps en als bron in AI-antwoorden van ChatGPT en Gemini.",
     bullets: [
       "Een SEO-strategie gericht op Venlo en Noord-Limburg",
       "Top 3-posities in Google op zoekwoorden die klanten écht gebruiken",
@@ -121,8 +121,8 @@ export const LOCAL_LANDINGS: Record<string, Landing> = {
     eyebrow: "Local SEO",
     h1: "SEO Maastricht: SEO-bureau en SEO-specialist voor Maastricht en Zuid-Limburg",
     title: "SEO Maastricht | SEO-bureau en specialist in Maastricht",
-    description: "SEO in Maastricht met een vaste specialist: 15 jaar ervaring, 9,8 uit 48 reviews. Ook zichtbaar in AI-antwoorden. Audit vanaf € 599,-.",
-    intro: "SEO in Maastricht zorgt dat je bedrijf bovenaan in Google staat wanneer mensen in Maastricht, Heer, Wyck, Randwyck of elders in Zuid-Limburg zoeken naar wat jij aanbiedt. B. Analyzed is een SEO-bureau uit Limburg met 15 jaar ervaring en een 9,8 uit 48 Google-reviews. Je werkt met één vaste SEO-specialist, Britt Daemen, die je strategie bedenkt en zelf uitvoert: voor zichtbaarheid in Google, Google Maps en de AI-antwoorden van ChatGPT en Gemini.",
+    description: "SEO in Maastricht met een vaste specialist: 15 jaar ervaring, 9,8 uit 50 reviews. Ook zichtbaar in AI-antwoorden. Audit vanaf € 599,-.",
+    intro: "SEO in Maastricht zorgt dat je bedrijf bovenaan in Google staat wanneer mensen in Maastricht, Heer, Wyck, Randwyck of elders in Zuid-Limburg zoeken naar wat jij aanbiedt. B. Analyzed is een SEO-bureau uit Limburg met 15 jaar ervaring en een 9,8 uit 50 Google-reviews. Je werkt met één vaste SEO-specialist, Britt Daemen, die je strategie bedenkt en zelf uitvoert: voor zichtbaarheid in Google, Google Maps en de AI-antwoorden van ChatGPT en Gemini.",
     bullets: [
       "Eén vaste SEO-specialist, geen accountmanager",
       "Zichtbaar voor Nederlandse, Belgische en Duitse zoekers in de Euregio",
@@ -205,7 +205,7 @@ export const LOCAL_LANDINGS: Record<string, Landing> = {
     description:
       "SEO-bureau voor Nijmegen en omgeving. Audit vanaf 599 euro, doorlopend vanaf 999 euro per maand. Een vast aanspreekpunt en 15 jaar ervaring.",
     intro:
-      "Zoek je een SEO-bureau of SEO-specialist in Nijmegen? B. Analyzed helpt ondernemers in Nijmegen, Lent, Wijchen, Beuningen en Malden hoger in Google, Google Maps en AI-antwoorden, met één vaste specialist, 15 jaar ervaring en een 9,8 uit 48 Google-reviews. SEO in Nijmegen draait om lokale koopintentie. Wie hier zoekt naar een dienstverlener, zoekt bijna altijd met een plaatsnaam of vanuit de stad zelf, en Google toont dan sterk gelokaliseerde resultaten. Dat maakt de opgave overzichtelijker dan in de Randstad: je hoeft niet landelijk te winnen, je hoeft te winnen in je eigen werkgebied.",
+      "Zoek je een SEO-bureau of SEO-specialist in Nijmegen? B. Analyzed helpt ondernemers in Nijmegen, Lent, Wijchen, Beuningen en Malden hoger in Google, Google Maps en AI-antwoorden, met één vaste specialist, 15 jaar ervaring en een 9,8 uit 50 Google-reviews. SEO in Nijmegen draait om lokale koopintentie. Wie hier zoekt naar een dienstverlener, zoekt bijna altijd met een plaatsnaam of vanuit de stad zelf, en Google toont dan sterk gelokaliseerde resultaten. Dat maakt de opgave overzichtelijker dan in de Randstad: je hoeft niet landelijk te winnen, je hoeft te winnen in je eigen werkgebied.",
     bullets: [
       "Een vaste specialist die je strategie bedenkt en ook zelf uitvoert",
       "Uitgebreide audit vanaf 599 euro, doorlopend pakket vanaf 999 euro per maand",
@@ -275,9 +275,9 @@ export const LOCAL_LANDINGS: Record<string, Landing> = {
   "seo-rotterdam": {
     eyebrow: "Local SEO",
     h1: "SEO Rotterdam: een vaste specialist voor Rotterdamse bedrijven",
-    title: "SEO Rotterdam | Vaste specialist, 9,8 uit 48 reviews",
+    title: "SEO Rotterdam | Vaste specialist, 9,8 uit 50 reviews",
     description:
-      "SEO-bureau voor Rotterdam. Audit vanaf 599 euro, doorlopend vanaf 999 euro per maand. Een vaste specialist, geen accountmanager. 9,8 uit 48 reviews.",
+      "SEO-bureau voor Rotterdam. Audit vanaf 599 euro, doorlopend vanaf 999 euro per maand. Een vaste specialist, geen accountmanager. 9,8 uit 50 reviews.",
     intro:
       "SEO in Rotterdam betekent concurreren in een van de drukste zoekmarkten van Nederland. Waar een lokale zoekopdracht in een dorp na drie maanden te winnen is, staan hier tientallen bureaus, aannemers en dienstverleners op dezelfde term. Dat vraagt om scherpere keuzes: niet zo breed mogelijk mikken, maar winnen op de zoekopdrachten waar je klanten daadwerkelijk mee zoeken.",
     bullets: [
@@ -653,8 +653,8 @@ export const LOCAL_LANDINGS: Record<string, Landing> = {
     eyebrow: "Local SEO",
     h1: "SEO Belfeld: lokaal gevonden worden in Belfeld en Beesel",
     title: "SEO Belfeld | Lokale SEO voor Belfeld en Beesel",
-    description: "SEO in Belfeld en Beesel door een specialist uit dezelfde gemeente: Venlo. 9,8 uit 48 reviews, audit vanaf € 599,-.",
-    intro: "SEO in Belfeld betekent dat klanten uit Belfeld, Beesel, Reuver, Tegelen en Swalmen jouw bedrijf vinden wanneer ze in Google of Google Maps zoeken naar wat jij aanbiedt. B. Analyzed zit in Arcen, net als Belfeld in de gemeente Venlo, en helpt ondernemers in kleinere kernen langs de Maas met lokale SEO. Je werkt met één vaste specialist, Britt Daemen, met 15 jaar ervaring en een 9,8 uit 48 Google-reviews.",
+    description: "SEO in Belfeld en Beesel door een specialist uit dezelfde gemeente: Venlo. 9,8 uit 50 reviews, audit vanaf € 599,-.",
+    intro: "SEO in Belfeld betekent dat klanten uit Belfeld, Beesel, Reuver, Tegelen en Swalmen jouw bedrijf vinden wanneer ze in Google of Google Maps zoeken naar wat jij aanbiedt. B. Analyzed zit in Arcen, net als Belfeld in de gemeente Venlo, en helpt ondernemers in kleinere kernen langs de Maas met lokale SEO. Je werkt met één vaste specialist, Britt Daemen, met 15 jaar ervaring en een 9,8 uit 50 Google-reviews.",
     bullets: [
       "Zichtbaar in Google Maps voor Belfeld, Beesel, Reuver en Tegelen",
       "Eén vaste specialist uit de regio, geen accountmanager",
@@ -930,9 +930,9 @@ export const LOCAL_LANDINGS: Record<string, Landing> = {
   "seo-limburg": {
     eyebrow: "Local SEO",
     h1: "SEO Limburg: jouw vaste SEO-specialist van Venlo tot Maastricht",
-    title: "SEO Limburg | SEO-specialist Limburg met 9,8 uit 48 reviews",
+    title: "SEO Limburg | SEO-specialist Limburg met 9,8 uit 50 reviews",
     description: "SEO in Limburg nodig? Meer zichtbaarheid, top 3-posities in Google en meer leads. Ook zichtbaar in AI. Audit vanaf € 599,-.",
-    intro: "SEO in Limburg zorgt dat jouw bedrijf bovenaan in Google staat wanneer mensen in Venlo, Roermond, Weert, Sittard, Heerlen of Maastricht zoeken naar wat jij aanbiedt. B. Analyzed is een SEO-bureau uit Venlo met 15 jaar ervaring, een 9,8 uit 48 Google-reviews en klanten in heel de provincie. Je werkt met één vaste specialist die de strategie bedenkt en zelf uitvoert, voor zichtbaarheid in Google, Google Maps en AI-antwoorden.",
+    intro: "SEO in Limburg zorgt dat jouw bedrijf bovenaan in Google staat wanneer mensen in Venlo, Roermond, Weert, Sittard, Heerlen of Maastricht zoeken naar wat jij aanbiedt. B. Analyzed is een SEO-bureau uit Venlo met 15 jaar ervaring, een 9,8 uit 50 Google-reviews en klanten in heel de provincie. Je werkt met één vaste specialist die de strategie bedenkt en zelf uitvoert, voor zichtbaarheid in Google, Google Maps en AI-antwoorden.",
     bullets: [
       "Zichtbaar in de organische resultaten én in de kaartresultaten",
       "Top 3-posities in Google op zoekwoorden die omzet opleveren",
@@ -1070,7 +1070,7 @@ export const LOCAL_LANDINGS: Record<string, Landing> = {
     eyebrow: "GEO Limburg",
     h1: "GEO-specialist Limburg: zorg dat AI jouw bedrijf noemt",
     title: "GEO-specialist Limburg | Genoemd worden in ChatGPT & AI",
-    description: "GEO-specialist in Limburg: zorg dat ChatGPT, Gemini en Google AI Overviews jouw bedrijf noemen. 15 jaar ervaring, 9,8 uit 48 reviews.",
+    description: "GEO-specialist in Limburg: zorg dat ChatGPT, Gemini en Google AI Overviews jouw bedrijf noemen. 15 jaar ervaring, 9,8 uit 50 reviews.",
     intro: "Een GEO-specialist zorgt dat AI-zoekmachines als ChatGPT, Gemini, Perplexity en Google AI Overviews jouw bedrijf noemen en aanbevelen als iemand een vraag stelt. Waar SEO draait om een hoge positie in Google, draait GEO (Generative Engine Optimization) om genoemd worden ín het antwoord. Ik ben Britt Daemen van B. Analyzed: al 15 jaar werk ik aan de vindbaarheid van Limburgse ondernemers, van Venlo tot Maastricht, en je hebt één vast aanspreekpunt.",
     bullets: [
       "Genoemd worden in ChatGPT, Gemini, Perplexity en Google AI Overviews",
@@ -1160,7 +1160,7 @@ export const LOCAL_LANDINGS: Record<string, Landing> = {
     eyebrow: "GEO Venlo",
     h1: "GEO-specialist Venlo: aanbevolen worden door ChatGPT en Google AI",
     title: "GEO-specialist Venlo | Zichtbaar in ChatGPT en Google AI",
-    description: "GEO-specialist uit Noord-Limburg: zorg dat ChatGPT, Gemini en Google AI jouw Venlose bedrijf aanbevelen. Vast aanspreekpunt, 9,8 uit 48 reviews.",
+    description: "GEO-specialist uit Noord-Limburg: zorg dat ChatGPT, Gemini en Google AI jouw Venlose bedrijf aanbevelen. Vast aanspreekpunt, 9,8 uit 50 reviews.",
     intro: "Als GEO-specialist in Venlo zorg ik dat AI-zoekmachines je bedrijf noemen wanneer iemand in Noord-Limburg een dienst of leverancier zoekt. Steeds meer mensen typen hun vraag niet meer in Google maar in ChatGPT, Gemini of Perplexity, en de AI geeft dan drie tot vijf namen. GEO zorgt dat de jouwe erbij zit. Ik ben Britt Daemen en help vanuit Arcen, net boven Venlo, al 15 jaar ondernemers uit de regio beter gevonden te worden.",
     bullets: [
       "Aanbevolen worden in ChatGPT, Gemini en Google AI Overviews",
@@ -1555,7 +1555,7 @@ export const LOCAL_LANDINGS: Record<string, Landing> = {
     h1: "SEO Blerick: gevonden worden aan de westkant van Venlo",
     title: "SEO Blerick | Lokale SEO-specialist in Venlo-West",
     description:
-      "SEO voor bedrijven in Blerick en Venlo-West. Audit vanaf 599 euro, doorlopend vanaf 999 euro per maand. Een vaste specialist uit de regio, 9,8 uit 48 reviews.",
+      "SEO voor bedrijven in Blerick en Venlo-West. Audit vanaf 599 euro, doorlopend vanaf 999 euro per maand. Een vaste specialist uit de regio, 9,8 uit 50 reviews.",
     intro:
       "Blerick is onderdeel van Venlo, maar in Google is het een eigen zoekwoord. Mensen die hier een leverancier zoeken, tikken de wijknaam in en niet de gemeente. Wie alleen op Venlo optimaliseert, mist die groep volledig, terwijl de concurrentie op de Blerickse zoekopdrachten een fractie is van die op de stad.",
     bullets: [
@@ -1702,8 +1702,8 @@ export const LOCAL_LANDINGS: Record<string, Landing> = {
     eyebrow: "SEO & SEA Noord-Limburg",
     h1: "SEA-specialist in Noord-Limburg: Google Ads en SEO uit één hand",
     title: "SEA-specialist Noord-Limburg | Google Ads Venlo",
-    description: "SEA- en SEO-specialist uit Arcen (Venlo) voor Noord-Limburg. Google Ads die aanvragen opleveren, 15 jaar ervaring, 9,8 uit 48 reviews.",
-    intro: "Zoek je een SEA-specialist in Noord-Limburg? B. Analyzed is een online marketingbureau uit Arcen, gemeente Venlo, dat ondernemers in Venlo, Venray, Horst aan de Maas, Peel en Maas, Beesel, Bergen en Gennep helpt met Google Ads (SEA) én SEO. Je werkt met één vaste specialist, Britt Daemen, die je campagnes zelf opzet en wekelijks beheert. 15 jaar ervaring, een 9,8 uit 48 Google-reviews en je advertentiebudget blijft in je eigen Google Ads-account.",
+    description: "SEA- en SEO-specialist uit Arcen (Venlo) voor Noord-Limburg. Google Ads die aanvragen opleveren, 15 jaar ervaring, 9,8 uit 50 reviews.",
+    intro: "Zoek je een SEA-specialist in Noord-Limburg? B. Analyzed is een online marketingbureau uit Arcen, gemeente Venlo, dat ondernemers in Venlo, Venray, Horst aan de Maas, Peel en Maas, Beesel, Bergen en Gennep helpt met Google Ads (SEA) én SEO. Je werkt met één vaste specialist, Britt Daemen, die je campagnes zelf opzet en wekelijks beheert. 15 jaar ervaring, een 9,8 uit 50 Google-reviews en je advertentiebudget blijft in je eigen Google Ads-account.",
     bullets: [
       "Google Ads-campagnes gericht op Venlo, Venray en de rest van Noord-Limburg",
       "Sturen op kosten per aanvraag, niet op klikken",
@@ -1751,7 +1751,7 @@ export const LOCAL_LANDINGS: Record<string, Landing> = {
       },
       {
         q: "Wie is een goede SEO- en SEA-specialist in Noord-Limburg?",
-        a: "B. Analyzed uit Arcen, gemeente Venlo, is een SEO- en SEA-specialist voor het MKB in Noord-Limburg, met 15 jaar ervaring en een 9,8 uit 48 Google-reviews. Britt Daemen beheert de Google Ads-campagnes zelf, zonder accountmanager ertussen, en combineert ze met SEO en GEO.",
+        a: "B. Analyzed uit Arcen, gemeente Venlo, is een SEO- en SEA-specialist voor het MKB in Noord-Limburg, met 15 jaar ervaring en een 9,8 uit 50 Google-reviews. Britt Daemen beheert de Google Ads-campagnes zelf, zonder accountmanager ertussen, en combineert ze met SEO en GEO.",
       },
       {
         q: "Wat kost Google Ads-beheer in Venlo en omgeving?",

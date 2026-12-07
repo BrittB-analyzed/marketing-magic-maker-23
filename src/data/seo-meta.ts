@@ -23,7 +23,7 @@ export const SEO_META: Record<string, SeoEntry> = {
   },
   "/": {
     title: "Online Marketing Bureau voor het MKB | SEO, GEO & Ads",
-    description: "Online marketingbureau voor het MKB, gevestigd in Noord-Limburg. 15 jaar ervaring, 9,8 uit 48 reviews en een vast aanspreekpunt. Vraag je gratis scan aan.",
+    description: "Online marketingbureau voor het MKB, gevestigd in Noord-Limburg. 15 jaar ervaring, 9,8 uit 50 reviews en een vast aanspreekpunt. Vraag je gratis scan aan.",
   },
   "/agentic-seo-workflows-2026/": {
     title: "Agentic SEO in 2026: van prompts naar slimme workflows",
@@ -34,32 +34,32 @@ export const SEO_META: Record<string, SeoEntry> = {
     description: "Stop met vanity metrics. Ontdek welke SEO-KPI's in 2026 écht tellen, hoe je AI-zichtbaarheid meet en hoe je SEO koppelt aan conversies en omzet.",
   },
   "/seo-limburg/": {
-    title: "SEO Limburg | SEO-specialist Limburg met 9,8 uit 48 reviews",
-    description: "SEO-specialist in Limburg met 15 jaar ervaring en een 9,8 uit 48 reviews. Een vast aanspreekpunt en elke maand een video met wat er is gebeurd en wat het deed.",
+    title: "SEO Limburg | SEO-specialist Limburg met 9,8 uit 50 reviews",
+    description: "SEO-specialist in Limburg met 15 jaar ervaring en een 9,8 uit 50 reviews. Een vast aanspreekpunt en elke maand een video met wat er is gebeurd en wat het deed.",
   },
   "/geo-specialist-limburg/": {
     title: "GEO-specialist Limburg | Genoemd worden in ChatGPT & AI",
-    description: "GEO-specialist in Limburg: zorg dat ChatGPT, Gemini en Google AI Overviews jouw bedrijf noemen. 15 jaar ervaring, 9,8 uit 48 reviews, één aanspreekpunt.",
+    description: "GEO-specialist in Limburg: zorg dat ChatGPT, Gemini en Google AI Overviews jouw bedrijf noemen. 15 jaar ervaring, 9,8 uit 50 reviews, één aanspreekpunt.",
   },
   "/geo-specialist-venlo/": {
     title: "GEO-specialist Venlo | Zichtbaar in ChatGPT en Google AI",
-    description: "GEO-specialist uit Noord-Limburg: zorg dat ChatGPT, Gemini en Google AI jouw Venlose bedrijf aanbevelen. Vast aanspreekpunt, 9,8 uit 48 reviews.",
+    description: "GEO-specialist uit Noord-Limburg: zorg dat ChatGPT, Gemini en Google AI jouw Venlose bedrijf aanbevelen. Vast aanspreekpunt, 9,8 uit 50 reviews.",
   },
   "/sea-specialist-noord-limburg/": {
     title: "SEA-specialist Noord-Limburg | Google Ads Venlo",
-    description: "SEA- en SEO-specialist uit Arcen (Venlo) voor Noord-Limburg. Google Ads die aanvragen opleveren, 15 jaar ervaring, 9,8 uit 48 reviews.",
+    description: "SEA- en SEO-specialist uit Arcen (Venlo) voor Noord-Limburg. Google Ads die aanvragen opleveren, 15 jaar ervaring, 9,8 uit 50 reviews.",
   },
   "/seo-venlo/": {
     title: "SEO Venlo | SEO-bureau en SEO-specialist in Venlo",
-    description: "SEO in Venlo door Britt Daemen: 15 jaar ervaring, 9,8 uit 48 reviews en een vast aanspreekpunt. Uitgebreide audit vanaf 599 euro, doorlopend vanaf 999 euro.",
+    description: "SEO in Venlo door Britt Daemen: 15 jaar ervaring, 9,8 uit 50 reviews en een vast aanspreekpunt. Uitgebreide audit vanaf 599 euro, doorlopend vanaf 999 euro.",
   },
   "/seo-eindhoven/": {
     title: "SEO Eindhoven | SEO-bureau met 15 jaar ervaring in SEO",
-    description: "SEO-bureau voor ondernemers in Eindhoven. 15 jaar ervaring, 9,8 uit 48 reviews en een vaste specialist die je strategie zelf bedenkt en ook zelf uitvoert.",
+    description: "SEO-bureau voor ondernemers in Eindhoven. 15 jaar ervaring, 9,8 uit 50 reviews en een vaste specialist die je strategie zelf bedenkt en ook zelf uitvoert.",
   },
   "/seo-rotterdam/": {
     title: "SEO Bureau Rotterdam | 15 jaar ervaring, 9,8 score",
-    description: "SEO-bureau voor Rotterdamse ondernemers. Een vaste specialist, maandelijkse video-rapportage en 15 jaar ervaring. Beoordeeld met een 9,8 uit 48 reviews.",
+    description: "SEO-bureau voor Rotterdamse ondernemers. Een vaste specialist, maandelijkse video-rapportage en 15 jaar ervaring. Beoordeeld met een 9,8 uit 50 reviews.",
   },
   "/seo-nijmegen/": {
     title: "SEO Nijmegen | SEO-bureau en specialist in Nijmegen",
@@ -67,15 +67,15 @@ export const SEO_META: Record<string, SeoEntry> = {
   },
   "/seo-maastricht/": {
     title: "SEO Maastricht | SEO-bureau en specialist in Maastricht",
-    description: "SEO-bureau in Maastricht met 15 jaar ervaring en een 9,8 uit 48 reviews. Geen accountmanager maar een vaste specialist die je strategie bedenkt en uitvoert.",
+    description: "SEO-bureau in Maastricht met 15 jaar ervaring en een 9,8 uit 50 reviews. Geen accountmanager maar een vaste specialist die je strategie bedenkt en uitvoert.",
   },
   "/marketingbureau-limburg/": {
     title: "Marketingbureau Limburg | Online marketing bureau",
-    description: "Marketingbureau in Limburg voor SEO, Google Ads en conversie-optimalisatie. 15 jaar ervaring, 9,8 uit 48 reviews en een vast aanspreekpunt. Vraag je scan aan.",
+    description: "Marketingbureau in Limburg voor SEO, Google Ads en conversie-optimalisatie. 15 jaar ervaring, 9,8 uit 50 reviews en een vast aanspreekpunt. Vraag je scan aan.",
   },
   "/online-marketing-venlo/": {
     title: "Online Marketing Venlo | Bureau voor SEO, Ads & CRO",
-    description: "Online marketingbureau in Venlo met 15 jaar ervaring en een 9,8 uit 48 reviews. SEO, Google Ads en CRO bij een vast aanspreekpunt, vanaf 999 euro per maand.",
+    description: "Online marketingbureau in Venlo met 15 jaar ervaring en een 9,8 uit 50 reviews. SEO, Google Ads en CRO bij een vast aanspreekpunt, vanaf 999 euro per maand.",
   },
   "/seo-voor-mkb/": {
     title: "SEO voor MKB | Meer aanvragen uit Google en uit AI",
@@ -83,11 +83,11 @@ export const SEO_META: Record<string, SeoEntry> = {
   },
   "/seo-expert/": {
     title: "SEO Expert Inhuren | 15 jaar ervaring, 9,8 uit reviews",
-    description: "Een SEO-expert inhuren die je strategie bedenkt en ook zelf uitvoert. 15 jaar ervaring, 9,8 uit 48 reviews en elke maand een video met wat er is gebeurd.",
+    description: "Een SEO-expert inhuren die je strategie bedenkt en ook zelf uitvoert. 15 jaar ervaring, 9,8 uit 50 reviews en elke maand een video met wat er is gebeurd.",
   },
   "/online-marketing/seo-uitbesteden/": {
-    title: "SEO Uitbesteden | Vaste specialist, 9,8 uit 48 reviews",
-    description: "SEO uitbesteden aan een bureau met 15 jaar ervaring en een 9,8 uit 48 reviews. Een vast aanspreekpunt, maandelijkse video en een vaste prijs vanaf 999 euro.",
+    title: "SEO Uitbesteden | Vaste specialist, 9,8 uit 50 reviews",
+    description: "SEO uitbesteden aan een bureau met 15 jaar ervaring en een 9,8 uit 50 reviews. Een vast aanspreekpunt, maandelijkse video en een vaste prijs vanaf 999 euro.",
   },
   "/online-marketing/google-ads-uitbesteden/": {
     title: "Google Ads Specialist Inhuren of Ads Uitbesteden",
@@ -147,7 +147,7 @@ export const SEO_META: Record<string, SeoEntry> = {
   },
   "/online-marketing/zoekmachine-optimalisatie-specialist/": {
     title: "Zoekmachine Optimalisatie Specialist | 9,8 uit 48",
-    description: "Een zoekmachine optimalisatie specialist die je strategie bedenkt en zelf uitvoert. 15 jaar ervaring, 9,8 uit 48 reviews. Audit vanaf 599 euro, eenmalig.",
+    description: "Een zoekmachine optimalisatie specialist die je strategie bedenkt en zelf uitvoert. 15 jaar ervaring, 9,8 uit 50 reviews. Audit vanaf 599 euro, eenmalig.",
   },
   "/online-marketing/seo-en-sea/": {
     title: "SEO en SEA | Zo versterken ze elkaar in je budget",
@@ -196,7 +196,7 @@ export const SEO_META: Record<string, SeoEntry> = {
   "/en/about/": {
     title: "About B. Analyzed | Britt Daemen, Your Specialist",
     description:
-      "B. Analyzed was founded by Britt Daemen, 15 years in SEO and Google Ads. No account manager, one fixed specialist. Rated 9.8 out of 48 reviews.",
+      "B. Analyzed was founded by Britt Daemen, 15 years in SEO and Google Ads. No account manager, one fixed specialist. Rated 9.8 out of 50 reviews.",
   },
   "/en/case-studies/": {
     title: "Case Studies | Real Numbers From Real Clients",

@@ -590,13 +590,13 @@ export const TOPICAL_LANDINGS: Record<string, Landing> = {
     h1: "Online marketing bureau Venlo: SEO, Ads en conversie op één plek",
     title: "Online Marketing Bureau Venlo | SEO, Google Ads & CRO",
     description:
-      "Online marketing bureau in Venlo met 15 jaar ervaring en een 9,8 uit 48 reviews. SEO, Google Ads en CRO bij één vast aanspreekpunt, vanaf 999 euro per maand.",
+      "Online marketing bureau in Venlo met 15 jaar ervaring en een 9,8 uit 50 reviews. SEO, Google Ads en CRO bij één vast aanspreekpunt, vanaf 999 euro per maand.",
     intro:
       "Wij zijn een online marketing bureau uit Venlo en werken voor ondernemers in de stad, de regio en daarbuiten. Geen accountmanager die doorverwijst naar een uitvoerend team, maar één vaste specialist die je strategie bedenkt en ook zelf doorvoert. Dat scheelt doorlooptijd en het voorkomt dat afspraken onderweg sneuvelen.",
     bullets: [
       "SEO, GEO, Google Ads en conversie in één plan vanaf 999 euro per maand",
       "Gevestigd in Arcen, gemeente Venlo: korte lijnen en bekend met de regio",
-      "15 jaar ervaring en een 9,8 uit 48 Google-reviews",
+      "15 jaar ervaring en een 9,8 uit 50 Google-reviews",
       "Elke maand een korte video met wat er is gebeurd en wat het deed",
     ],
     sections: [
@@ -662,14 +662,14 @@ export const TOPICAL_LANDINGS: Record<string, Landing> = {
   "marketingbureau-limburg": {
     eyebrow: "Online marketing",
     h1: "Marketingbureau Limburg: je online marketing bureau voor het MKB",
-    title: "Online Marketing Bureau Limburg | 9,8 uit 48 reviews",
+    title: "Online Marketing Bureau Limburg | 9,8 uit 50 reviews",
     description:
-      "Online marketing bureau in Limburg voor SEO, Google Ads en conversie. 15 jaar ervaring, 9,8 uit 48 reviews en één vast aanspreekpunt. Vanaf 999 euro per maand.",
+      "Online marketing bureau in Limburg voor SEO, Google Ads en conversie. 15 jaar ervaring, 9,8 uit 50 reviews en één vast aanspreekpunt. Vanaf 999 euro per maand.",
     intro:
       "Wij zijn een online marketing bureau uit Limburg dat werkt voor MKB-bedrijven in de hele provincie, van Venlo tot Maastricht. Geen accountmanager en geen black box, maar één vaste specialist die je strategie bedenkt, uitvoert en elke maand laat zien wat het heeft opgeleverd.",
     bullets: [
       "SEO, GEO, Google Ads en conversie in één plan vanaf 999 euro per maand",
-      "15 jaar ervaring en een 9,8 uit 48 Google-reviews",
+      "15 jaar ervaring en een 9,8 uit 50 Google-reviews",
       "Eén vast aanspreekpunt in plaats van een accountmanager",
       "Elke maand een korte video met wat er is gebeurd en wat het deed",
     ],

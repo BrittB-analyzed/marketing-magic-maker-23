@@ -47,7 +47,7 @@ Verwacht: 161. Verder horen deze allemaal een 200 te geven:
 - de dertien casepagina's onder `/cases/`
 - `/online-marketing-venray/` en `/seo-blerick/`
 
-En op de homepage hoort `reviewCount` op **48** te staan.
+En op de homepage hoort `reviewCount` op **50** te staan.
 
 ## Hoe de uitrol loopt
 
