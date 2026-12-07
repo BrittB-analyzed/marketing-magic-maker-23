@@ -2,6 +2,7 @@ import { useState } from "react";
 import { Star } from "lucide-react";
 import { Link } from "@tanstack/react-router";
 import { REVIEWS } from "@/content/reviews";
+import { BEDRIJFSCIJFERS } from "@/data/bedrijfscijfers";
 import { Section, SectionHeading } from "@/components/site/page-bits";
 
 function Stars() {
@@ -32,7 +33,7 @@ export function ReviewsSection({
     <Section id="klantwaarderingen" className="border-t border-brand-line bg-brand-sand">
       <SectionHeading
         eyebrow="Klantwaarderingen"
-        title={title ?? `Wat ${REVIEWS.length} opdrachtgevers over ons zeggen`}
+        title={title ?? `Wat ${BEDRIJFSCIJFERS.aantalReviews} opdrachtgevers over ons zeggen`}
         intro={
           intro ??
           "Klanttevredenheid staat bij ons voorop. Gaan we voor resultaat en betekent dat een stapje extra? Dan doen we dat graag. De meeste opdrachtgevers werken al jaren met ons samen."
